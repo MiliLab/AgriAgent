@@ -1,6 +1,7 @@
-"""Pure retrieval rules; no truth labels or per-sample tuning."""
+"""Prepare retrieval queries, collapse duplicate classes, and select image crops."""
 
-import copy, re
+import copy
+import re
 
 POLICY = "v9_canonical_safe_query_adaptive_windows_v2"
 CROP_WEIGHT = 0.35

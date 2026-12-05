@@ -83,20 +83,20 @@ Run each command in its own terminal. Use a fresh run directory for each run. Th
 
 ~~~bash
 # Terminal 1 · SigLIP 2 and the AgriKB knowledge bank
-.venv-agent/bin/python -m new_agent.serve_kb \
+.venv-agent/bin/python -m agent.serve_kb \
   --kb assets/wiki-v16 --siglip assets/siglip2 \
   --cache outputs/agriagent-quickstart/kb-cache
 ~~~
 
 ~~~bash
 # Terminal 2 · visual reranking
-CUDA_VISIBLE_DEVICES=1 .venv-model/bin/python -m new_agent.serve_reranker \
+CUDA_VISIBLE_DEVICES=1 .venv-model/bin/python -m agent.serve_reranker \
   --model assets/reranker --cache outputs/agriagent-quickstart/rerank-cache
 ~~~
 
 ~~~bash
 # Terminal 3 · the vision-language model used for both stages
-CUDA_VISIBLE_DEVICES=0 .venv-model/bin/python -m new_agent.serve_vlm \
+CUDA_VISIBLE_DEVICES=0 .venv-model/bin/python -m agent.serve_vlm \
   --model-path assets/agent-epoch6 --port 18082 \
   --run-dir outputs/agriagent-quickstart/vlm
 ~~~
@@ -106,11 +106,11 @@ CUDA_VISIBLE_DEVICES=0 .venv-model/bin/python -m new_agent.serve_vlm \
 In a fourth terminal, generate a query manifest and classifier cards, then run AgriAgent. If you already have matching cards and a manifest, start with the second command. Relative image paths in the manifest resolve from its directory.
 
 ~~~bash
-.venv-agent/bin/python -m new_agent.classifier \
+.venv-agent/bin/python -m agent.classifier \
   --images assets/queries --checkpoint assets/classifier/model_best.pth.tar \
   --device cpu --out outputs/agriagent-quickstart/input
 
-.venv-agent/bin/python -m new_agent.run \
+.venv-agent/bin/python -m agent.run \
   --manifest outputs/agriagent-quickstart/input/public.jsonl \
   --cards outputs/agriagent-quickstart/input/classifier_cards.jsonl \
   --siglip assets/siglip2 --image-root assets/wiki-v16/images \
@@ -123,6 +123,16 @@ In a fourth terminal, generate a query manifest and classifier cards, then run A
 | `reviews.jsonl` | Conflict candidates, presentation orders, votes, and review errors if present |
 | `predictions.jsonl` | Canonical `step1_code` and `final_code` per image. Unmapped codes are JSON `null`. |
 
+## Code layout
+
+| Path | Role |
+| :--- | :--- |
+| `agent/run.py` | Batch inference and JSONL outputs |
+| `agent/dialogue.py`, `agent/review.py` | Initial recognition and two-order review |
+| `agent/retrieval/` | AgriKB search, rank fusion, and visual reranking |
+| `agent/score.py`, `agent/replay.py` | Scoring and benchmark replay |
+| `config/` | Class names, aliases, and reference-bank scope |
+
 ## Evaluation
 
 ### Score predictions
@@ -130,7 +140,7 @@ In a fourth terminal, generate a query manifest and classifier cards, then run A
 To evaluate predictions on OpenAgri, provide a truth JSONL file with `image_sha256` and `true_code` on every row. The scorer pairs predictions and truth one-to-one by image SHA-256.
 
 ~~~bash
-.venv-agent/bin/python -m new_agent.score \
+.venv-agent/bin/python -m agent.score \
   --predictions outputs/agriagent-quickstart/prediction/predictions.jsonl \
   --truth assets/openagri-test-truth.jsonl
 ~~~
@@ -140,12 +150,12 @@ To evaluate predictions on OpenAgri, provide a truth JSONL file with `image_sha2
 Replay archived OpenAgri review answers on CPU to check both predictions for each image against `evaluation/paired.csv`. Pass `--image-root` to also verify reference selection, image hashes, and presentation order.
 
 ~~~bash
-.venv-agent/bin/python -m new_agent.replay \
+.venv-agent/bin/python -m agent.replay \
   --archive-run /path/to/openagri-run \
   --image-root assets/wiki-v16/images
 ~~~
 
-The benchmark used two A800 GPUs, each serving an identical Epoch 6 replica with a 65,536-token context, up to eight concurrent sequences, and up to seven images per request. GPU 1 also hosted the reranker. For this layout, give the second replica its own run directory and use `--port 18083 --memory-fraction 0.5`. Pass `--api-base http://127.0.0.1:18082/v1 --api-base http://127.0.0.1:18083/v1` to `new_agent.run`. Both orders for a given image go to the same replica.
+The benchmark used two A800 GPUs, each serving an identical Epoch 6 replica with a 65,536-token context, up to eight concurrent sequences, and up to seven images per request. GPU 1 also hosted the reranker. For this layout, give the second replica its own run directory and use `--port 18083 --memory-fraction 0.5`. Pass `--api-base http://127.0.0.1:18082/v1 --api-base http://127.0.0.1:18083/v1` to `agent.run`. Both orders for a given image go to the same replica.
 
 ### Run unit tests
 

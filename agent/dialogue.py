@@ -7,18 +7,17 @@ import json
 import re
 from pathlib import Path
 
-from .evidence import SAMPLER_GUIDANCE, reference_attachments
-from .transport import transport_image
-from .protocol import swift_hermes_system_prompt
-from .protocol import repair_instruction
 from .contract import (
-    SYSTEM_PROMPT,
     CLASSIFIER_PREDICT,
     RAG_SEARCH,
+    SYSTEM_PROMPT,
     tool_schemas,
     validate_arguments,
     validate_messages,
 )
+from .evidence import SAMPLER_GUIDANCE, reference_attachments
+from .protocol import repair_instruction, swift_hermes_system_prompt
+from .transport import transport_image
 
 OBSERVE = "Observation stage only. In this turn describe visible morphology, affected organ and what is not visible in 2-4 sentences. Do not name a disease, choose an option, emit answer tags, or call a tool. A separate next turn will request classification and retrieval."
 CONTINUE = "Observation stage complete. Now call agrinet_classifier_predict, then perform 1-3 RAG searches. Do not give a final answer before reading their results."

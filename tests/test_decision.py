@@ -2,9 +2,9 @@
 
 import unittest
 
-from new_agent.decision import decide
-from new_agent.files import config
-from new_agent.review import parse_vote
+from agent.decision import decide
+from agent.files import config
+from agent.review import parse_vote
 
 
 class ReviewDecisionTest(unittest.TestCase):

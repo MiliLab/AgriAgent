@@ -1,6 +1,8 @@
-import socket, random, json
-from urllib.request import Request, urlopen
+import json
+import random
+import socket
 from urllib.error import URLError
+from urllib.request import Request, urlopen
 
 
 def choose_port(requested: int) -> int:

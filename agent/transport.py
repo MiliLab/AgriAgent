@@ -1,7 +1,12 @@
 from __future__ import annotations
-import base64, hashlib, io, mimetypes
+
+import base64
+import hashlib
+import io
+import mimetypes
 from pathlib import Path
 from typing import Any
+
 from PIL import Image
 
 

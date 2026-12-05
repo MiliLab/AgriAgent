@@ -4,6 +4,7 @@ import argparse
 import csv
 import json
 from pathlib import Path
+
 from .decision import decide
 from .files import config, indexed, rows
 from .review import code, first_visual, parse_vote, prepare

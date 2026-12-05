@@ -1,8 +1,9 @@
-"""Serve Qwen visual reranking and forward text-only requests to v16."""
+"""Serve Qwen visual reranking and forward text-only requests to AgriKB."""
 
 import argparse
 from pathlib import Path
 from threading import Lock
+
 from .files import sha256
 
 
@@ -18,6 +19,7 @@ def main():
     import uvicorn
     from fastapi import FastAPI, HTTPException
     from pydantic import BaseModel
+
     from .retrieval.reranker import PairReranker, public_evidence
 
     class SearchBody(BaseModel):

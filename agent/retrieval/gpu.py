@@ -1,4 +1,5 @@
 import types
+
 import torch
 from PIL import Image, ImageOps
 

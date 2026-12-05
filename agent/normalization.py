@@ -1,4 +1,5 @@
-import re, unicodedata
+import re
+import unicodedata
 from typing import Any
 
 ANSWER_PREFIX_RE = re.compile(

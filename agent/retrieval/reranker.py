@@ -1,9 +1,13 @@
-"""Score the v16 recall pool with the paired Qwen model and return its top three."""
+"""Score AgriKB candidates with the paired Qwen model and return its top three."""
 
-import copy, hashlib, json
+import copy
+import hashlib
+import json
 from pathlib import Path
+
 import numpy as np
 import torch
+
 from ..vendor.qwen3_vl_reranker import Qwen3VLReranker
 from .gpu import fast_patch, image
 

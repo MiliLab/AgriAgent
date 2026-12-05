@@ -1,9 +1,10 @@
 """Score canonical class codes, with exact one-to-one matching by image SHA-256."""
 
 import argparse
-from collections import Counter
 import json
+from collections import Counter
 from pathlib import Path
+
 from .files import config, indexed, rows
 
 

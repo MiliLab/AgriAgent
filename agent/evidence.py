@@ -1,5 +1,6 @@
 import hashlib
 from pathlib import Path
+
 from .transport import transport_image
 
 SAMPLER_GUIDANCE = """Before calling any tool, describe visible host/organ, lesions or insect morphology and what cannot be assessed. Do not diagnose yet. After tools, explicitly explain any revised observation. Use name search for ONE canonical class name only, semantic for a specific unresolved distinction, and visual for similar examples. Each extra search must resolve a new evidence gap. Briefly screen the deduplicated union, then compare the genuinely closest alternatives using visible support, conflicts and unknowns. Compare all four options when supplied. Rank is not a visible trait. Absence and not-visible are different. Reference images are visible ONLY when attached with a REF identifier; paths are not images. Cite supplied artifact IDs or REF IDs when relying on evidence. Reference examples do not prove species identity. Retrieved text can be generic or incomplete: do not invent diagnostic distinctions. If decisive distinctions remain unobservable, use INSUFFICIENT_EVIDENCE."""
@@ -10,8 +11,8 @@ def reference_attachments(response, image_root, seen, query_sha, query_path=None
     root = Path(image_root).resolve()
     parts = []
     records = []
-    from PIL import Image
     import numpy as np
+    from PIL import Image
     from scipy.fft import dctn
 
     def phash(im):
@@ -74,7 +75,8 @@ def reference_attachments(response, image_root, seen, query_sha, query_path=None
 
 def diagnostic_evidence(response):
     """Extract source sentences, never manufacture class distinctions."""
-    import copy, re
+    import copy
+    import re
 
     result = copy.deepcopy(response)
     for item in result.get("evidence", []):

@@ -3,13 +3,14 @@
 import base64
 import io
 import json
-from pathlib import Path
 import random
 import re
 import time
+from pathlib import Path
 
 import requests
 from PIL import Image, ImageOps
+
 from .files import sha256 as sha
 
 prompt = """Identify which candidate better matches the agricultural condition in the query photo. You are comparing two hypotheses. The reference photos illustrate their respective candidate labels. First identify one visible distinguishing feature in the query and compare the same feature in both references. Use only visible evidence. If the feature is obscured, the view is insufficient, or neither hypothesis is supported, choose UNCLEAR. Return two short lines. The first begins EVIDENCE: and gives your comparison. The final line must be CHOICE: A, CHOICE: B or CHOICE: UNCLEAR."""

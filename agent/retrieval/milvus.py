@@ -12,7 +12,6 @@ from transformers import AutoModel, AutoProcessor
 
 from .contracts import RagSearchRequest
 
-
 CLASS_FIELDS = [
     "entry_id",
     "code",

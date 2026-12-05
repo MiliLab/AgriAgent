@@ -1,17 +1,18 @@
-"""Serve the frozen 211-class v16 knowledge bank over local HTTP."""
+"""Serve the 211-class AgriKB snapshot over local HTTP."""
 
 import argparse
 import shutil
 import tempfile
 import threading
 from pathlib import Path
+
 from .files import config, sha256
 
 
 def create_backend(kb, model, cache, database):
-    from .retrieval.v16_backend import V16Backend
+    from .retrieval.knowledge_base import AgriKBBackend
 
-    class ScopedBackend(V16Backend):
+    class ScopedBackend(AgriKBBackend):
         def search(self, request):
             if request.retrieval_type not in {
                 "visual",
@@ -79,6 +80,7 @@ def main():
     args = parser.parse_args()
     import torch
     import uvicorn
+
     from .retrieval.cache import prepare_milvus_cache
     from .retrieval.results import RetrievalService
     from .retrieval.service import create_app

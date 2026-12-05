@@ -7,13 +7,13 @@ from pathlib import Path
 
 import requests
 
-from .agent import FINALIZE, evaluate
 from .classifier import QUESTION
 from .contract import rag_request
 from .decision import decide
+from .dialogue import FINALIZE, evaluate
 from .evidence import diagnostic_evidence, partition_evidence
 from .files import config, indexed, rows, sha256, write_row
-from .retrieval.v9_rules import prepare_request
+from .retrieval.search_rules import prepare_request
 from .review import prepare, review
 
 

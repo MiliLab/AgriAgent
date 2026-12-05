@@ -1,6 +1,7 @@
-"""Fixed, label-free Top20 cross-modal reranking policy."""
+"""Fuse visual and text rankings with weighted reciprocal rank fusion."""
 
-import copy, math
+import copy
+import math
 
 POLICY = "v14_expanded_formal20_image_text_rrf_v1"
 POOL = 20

@@ -2,8 +2,9 @@
 
 import argparse
 from pathlib import Path
-from .files import config, sha256, write_rows
+
 from .classifier_hints import enrich_card
+from .files import config, sha256, write_rows
 
 QUESTION = "Identify the agricultural disease or pest shown in this image."
 

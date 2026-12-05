@@ -1,26 +1,33 @@
-"""Task-local V9 backend; bounded query views, immutable V8 reference index."""
+"""Search the AgriKB reference snapshot with image and text embeddings."""
 
-import hashlib, json, os, tempfile
+import hashlib
+import json
+import os
+import tempfile
 from pathlib import Path
+
 import numpy as np
 import torch
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parent
 from .milvus import MilvusSiglipBackend
-from .v9_rules import (
-    POLICY,
+from .rank_fusion import POLICY as FUSION_POLICY
+from .rank_fusion import POOL, rerank
+from .search_rules import (
     CROP_WEIGHT,
-    crop_boxes,
-    small_subject,
     canonical_key,
-    deduplicate,
     compact_query,
+    crop_boxes,
+    deduplicate,
     safe_query,
+    small_subject,
+)
+from .search_rules import (
+    POLICY as SEARCH_POLICY,
 )
 
 
-class V11Backend(MilvusSiglipBackend):
+class AgriKBBackend(MilvusSiglipBackend):
     def __init__(self, inputs, cache, model_path, db_path):
         self.inputs = Path(inputs)
         self.cache = Path(cache)
@@ -99,7 +106,7 @@ class V11Backend(MilvusSiglipBackend):
             Path(__file__).read_bytes()
         ).hexdigest()
         self.encoder_binding["rules_code"] = hashlib.sha256(
-            (ROOT / "v9_rules.py").read_bytes()
+            Path(__file__).with_name("search_rules.py").read_bytes()
         ).hexdigest()
 
     def _plain_row(self, row):
@@ -118,11 +125,12 @@ class V11Backend(MilvusSiglipBackend):
     def health(self):
         result = super().health()
         result.update(
-            retrieval_policy=POLICY,
+            retrieval_policy=FUSION_POLICY,
+            rerank_pool=POOL,
             database_sha256=self.manifest["database_sha256"],
             neighbors_sha256=self.manifest["neighbors_sha256"],
             neighbor_classes=len(self.graph),
-            reference_version="v11",
+            reference_version="v16",
         )
         return result
 
@@ -162,7 +170,7 @@ class V11Backend(MilvusSiglipBackend):
                 score=float(s),
                 semantic_query=effective,
                 semantic_query_tokens=meta["effective_tokens"],
-                retrieval_policy=POLICY,
+                retrieval_policy=SEARCH_POLICY,
             )
             for k, s in zip(self.class_keys, scores)
         ]
@@ -182,7 +190,7 @@ class V11Backend(MilvusSiglipBackend):
                 "query_sha256": image_sha,
                 "boxes": boxes,
                 "encoder": self.encoder_binding,
-                "policy": POLICY,
+                "policy": SEARCH_POLICY,
             }
             key = hashlib.sha256(
                 json.dumps(binding, sort_keys=True).encode()
@@ -239,7 +247,7 @@ class V11Backend(MilvusSiglipBackend):
                     / "images"
                     / Path(self.images[i]["local_reference_image"]).name
                 ),
-                retrieval_policy=POLICY,
+                retrieval_policy=SEARCH_POLICY,
             )
             if full is not None:
                 row["component_scores"] = {
@@ -256,30 +264,30 @@ class V11Backend(MilvusSiglipBackend):
             result.append(row)
         return sorted(result, key=lambda r: (-r["score"], r["entry_id"]))
 
-    def visual_arms(self, path, context, limit=20):
-        use_crops = small_subject(context)
-        features, boxes, image_sha = self.query_vectors(path, use_crops)
+    def _visual_hits(self, path, context, limit):
+        features, boxes, image_sha = self.query_vectors(path, small_subject(context))
         similarities = features @ self.image_bank.T
         full = similarities[0]
-        raw = self.source_hits(full)
-        crop = similarities[1:].max(axis=0) if len(boxes) > 1 else full
+        local = similarities[1:].max(axis=0) if len(boxes) > 1 else full
         fused = (
-            (1 - CROP_WEIGHT) * full + CROP_WEIGHT * crop if len(boxes) > 1 else full
+            (1 - CROP_WEIGHT) * full + CROP_WEIGHT * local if len(boxes) > 1 else full
         )
-        hybrid = self.source_hits(
-            fused, full=full, cropped=crop, boxes=boxes, image_sha=image_sha
+        sources = self.source_hits(
+            fused, full=full, cropped=local, boxes=boxes, image_sha=image_sha
         )
-        return {
-            "original_source_topk": raw[:limit],
-            "canonical_full_topk": deduplicate(raw, self.registered, limit),
-            "adaptive_local_topk": deduplicate(hybrid, self.registered, limit),
-            "crop_triggered": use_crops,
-            "views": len(boxes),
-        }
+        candidates = deduplicate(sources, self.registered, 1000)
+        formal = [
+            row
+            for row in candidates
+            if row["retrieval_identity"].startswith("canonical:")
+        ][:POOL]
+        scores = features[0] @ self.text_bank.T
+        text_scores = {key: float(score) for key, score in zip(self.class_keys, scores)}
+        return rerank(formal, text_scores, limit)
 
     def search(self, request):
         if request.retrieval_type in {"visual", "image", "image-to-class"}:
-            return self.visual_arms(
+            return self._visual_hits(
                 request.query_image, request.query_text, request.top_k
-            )["adaptive_local_topk"]
+            )
         return deduplicate(super().search(request), self.registered, request.top_k)
