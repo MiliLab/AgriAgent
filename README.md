@@ -101,6 +101,8 @@ CUDA_VISIBLE_DEVICES=0 .venv-model/bin/python -m agent.serve_vlm \
   --run-dir outputs/agriagent-quickstart/vlm
 ~~~
 
+The model launcher defaults to vLLM. Use `--backend vllm` to select it explicitly. To use an existing compatible server, pass its base URL (including `/v1`) through `agent.run --api-base` and set `--model` to its served model name. The endpoint must support image inputs and AgriAgent's generation options.
+
 ### Run inference
 
 In a fourth terminal, generate a query manifest and classifier cards, then run AgriAgent. If you already have matching cards and a manifest, start with the second command. Relative image paths in the manifest resolve from its directory.
@@ -130,6 +132,7 @@ In a fourth terminal, generate a query manifest and classifier cards, then run A
 | `agent/run.py` | Batch inference and JSONL outputs |
 | `agent/dialogue.py`, `agent/review.py` | Initial recognition and two-order review |
 | `agent/retrieval/` | AgriKB search, rank fusion, and visual reranking |
+| `agent/serving/` | Model server backend interface, vLLM adapter, and process supervision |
 | `agent/score.py`, `agent/replay.py` | Scoring and benchmark replay |
 | `config/` | Class names, aliases, and reference-bank scope |
 
