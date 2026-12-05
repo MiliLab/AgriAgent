@@ -1,0 +1,169 @@
+<div align="center">
+
+<h1>🌱 AgriAgent</h1>
+
+<h3>An evidence-grounded differential reasoning agent for open-world fine-grained visual recognition in agriculture</h3>
+
+<p>
+  <strong>Lei Liu</strong><sup>1,3,*</sup> · <strong>Wentao Jiang</strong><sup>2,*</sup> · <strong>Jing Zhang</strong><sup>2,*,†</sup> · Yuefeng Du<sup>1,†</sup><br>
+  Tao Huang<sup>2</sup> · Guorun Li<sup>1</sup> · Xiaoyu Li<sup>1</sup> · Yufei Xu<sup>2</sup><br>
+  Bo Du<sup>2</sup> · Zhenghe Song<sup>1</sup> · Hongwen Li<sup>1</sup> · Dacheng Tao<sup>3,†</sup>
+</p>
+
+<p>
+  <sup>1</sup> China Agricultural University · <sup>2</sup> Wuhan University · <sup>3</sup> Nanyang Technological University<br>
+  <sub>* Equal contribution · † Corresponding authors</sub>
+</p>
+
+<p>
+  <img alt="arXiv: Coming Soon" src="https://img.shields.io/badge/arXiv-Coming%20Soon-B31B1B?style=flat-square&amp;logo=arxiv&amp;logoColor=white">
+  <img alt="Hugging Face: Coming Soon" src="https://img.shields.io/badge/Hugging%20Face-Coming%20Soon-F9CB43?style=flat-square&amp;logo=huggingface&amp;logoColor=231F20">
+</p>
+
+<p><a href="#method">🔬 Method</a> · <a href="#results">📊 Results</a> · <a href="#quick-start">🚀 Quick Start</a> · <a href="#evaluation">🎯 Evaluation</a></p>
+
+</div>
+
+<p align="center">
+  <a href="figures/agriagent-overview.png"><img src="figures/agriagent-overview.png" alt="AgriAgent workflow with a specialist classifier, AgriKB retrieval, and two-order review" width="900"></a><br>
+  <em>AgriAgent compares classifier and retrieval evidence, then reviews disagreements in both candidate orders.</em>
+</p>
+
+AgriAgent identifies crop diseases and pests from images, including classes outside its image classifier's label set. It combines classifier predictions with retrieved reference images and descriptions, then reviews disagreements between the two sources. On the **OpenAgri test set**, review improved accuracy from **67.62% to 69.77%** across 1,019 images.
+
+## Method
+
+1. **Recognize from visual evidence.** AgriAgent uses a fine-tuned Qwen3-VL-4B model to describe visible traits and compare candidates. A ViT-L/16 classifier proposes three classes. AgriAgent then searches by image, name, or description. SigLIP 2 and a Qwen visual reranker bring the most relevant references into the comparison.
+2. **Review conflicting candidates.** When the classifier and the first reranked visual search favor different classes, AgriAgent compares one reference image per candidate in both presentation orders. It adopts the agreed class when both reviews select the same candidate and the initial prediction belongs to the pair.
+
+## Results
+
+| OpenAgri test set | Correct / Images | Accuracy |
+| :--- | ---: | ---: |
+| Initial recognition | 689 / 1,019 | 67.62% |
+| **After two-order review** | **711 / 1,019** | **69.77%** |
+| Classes covered by the classifier (107) | 471 / 545 | 86.42% |
+| Classes outside the classifier label set (104) | 240 / 474 | 50.63% |
+
+Final macro accuracy across the 211 classes was **68.84%**.
+
+## Quick Start
+
+Run the commands from the AgriAgent checkout. The agent environment uses Python 3.12 and serves the classifier and knowledge bank on CPU in this example. The model-server environment uses Python 3.10 and runs vLLM and visual reranking on CUDA. Use NVIDIA GPUs with BF16 support and a driver compatible with PyTorch and vLLM.
+
+~~~bash
+python3.12 -m venv .venv-agent
+.venv-agent/bin/python -m pip install -r requirements/agent.txt
+python3.10 -m venv .venv-model
+.venv-model/bin/python -m pip install -r requirements/model-server.txt
+~~~
+
+### External assets
+
+Place the original assets at the paths below, or adjust the command arguments. Keep each complete model directory, including its configuration and tokenizer or image processor files.
+
+| Example path | Required asset |
+| :--- | :--- |
+| `assets/agent-epoch6/` | Fine-tuned OpenAgri Qwen3-VL-4B Epoch 6 checkpoint |
+| `assets/classifier/model_best.pth.tar` | ViT-L/16 checkpoint matching the 107-class label order in `config/classifier_labels.json` |
+| `assets/siglip2/` | Original SigLIP 2 So400m patch16 NaFlex encoder |
+| `assets/reranker/` | Qwen3-VL-Reranker-2B, snapshot `4bd860ac4f15ad1897a214615cccc700f8f71818` |
+| `assets/wiki-v16/` | AgriKB snapshot with `index.db`, `manifest.json`, `catalog.json`, `neighbors.jsonl`, `canonical_label_registry.jsonl`, and the `images/` directory |
+| `assets/queries/` | An image directory. A single image path also works. |
+
+The knowledge bank used for inference covers 211 classes, with 244 source entries and 525 reference images. Verify the model weights and index with the release checksums.
+
+~~~bash
+sha256sum -c config/external_assets.sha256
+~~~
+
+### Start the services
+
+Run each command in its own terminal. Use a fresh run directory for each run. The two-GPU example places the agent model on GPU 0 and the visual reranker on GPU 1. Wait for all three services to finish loading before running inference.
+
+~~~bash
+# Terminal 1 · SigLIP 2 and the AgriKB knowledge bank
+.venv-agent/bin/python -m agent.serve_kb \
+  --kb assets/wiki-v16 --siglip assets/siglip2 \
+  --cache outputs/agriagent-quickstart/kb-cache
+~~~
+
+~~~bash
+# Terminal 2 · visual reranking
+CUDA_VISIBLE_DEVICES=1 .venv-model/bin/python -m agent.serve_reranker \
+  --model assets/reranker --cache outputs/agriagent-quickstart/rerank-cache
+~~~
+
+~~~bash
+# Terminal 3 · the vision-language model used for both stages
+CUDA_VISIBLE_DEVICES=0 .venv-model/bin/python -m agent.serve_vlm \
+  --model-path assets/agent-epoch6 --port 18082 \
+  --run-dir outputs/agriagent-quickstart/vlm
+~~~
+
+The model launcher defaults to vLLM. Use `--backend vllm` to select it explicitly. To use an existing compatible server, pass its base URL (including `/v1`) through `agent.run --api-base` and set `--model` to its served model name. The endpoint must support image inputs and AgriAgent's generation options.
+
+### Run inference
+
+In a fourth terminal, generate a query manifest and classifier cards, then run AgriAgent. If you already have matching cards and a manifest, start with the second command. Relative image paths in the manifest resolve from its directory.
+
+~~~bash
+.venv-agent/bin/python -m agent.classifier \
+  --images assets/queries --checkpoint assets/classifier/model_best.pth.tar \
+  --device cpu --out outputs/agriagent-quickstart/input
+
+.venv-agent/bin/python -m agent.run \
+  --manifest outputs/agriagent-quickstart/input/public.jsonl \
+  --cards outputs/agriagent-quickstart/input/classifier_cards.jsonl \
+  --siglip assets/siglip2 --image-root assets/wiki-v16/images \
+  --out outputs/agriagent-quickstart/prediction
+~~~
+
+| Output file | Contents |
+| :--- | :--- |
+| `step1.jsonl` | Initial answer, tool calls, and error details if present |
+| `reviews.jsonl` | Conflict candidates, presentation orders, votes, and review errors if present |
+| `predictions.jsonl` | Canonical `step1_code` and `final_code` per image. Unmapped codes are JSON `null`. |
+
+## Code layout
+
+| Path | Role |
+| :--- | :--- |
+| `agent/run.py` | Batch inference and JSONL outputs |
+| `agent/dialogue.py`, `agent/review.py` | Initial recognition and two-order review |
+| `agent/retrieval/` | AgriKB search, rank fusion, and visual reranking |
+| `agent/serving/` | Model server backend interface, vLLM adapter, and process supervision |
+| `agent/score.py`, `agent/replay.py` | Scoring and benchmark replay |
+| `config/` | Class names, aliases, and reference-bank scope |
+
+## Evaluation
+
+### Score predictions
+
+To evaluate predictions on OpenAgri, provide a truth JSONL file with `image_sha256` and `true_code` on every row. The scorer pairs predictions and truth one-to-one by image SHA-256.
+
+~~~bash
+.venv-agent/bin/python -m agent.score \
+  --predictions outputs/agriagent-quickstart/prediction/predictions.jsonl \
+  --truth assets/openagri-test-truth.jsonl
+~~~
+
+### Replay the historical benchmark
+
+Replay archived OpenAgri review answers on CPU to check both predictions for each image against `evaluation/paired.csv`. Pass `--image-root` to also verify reference selection, image hashes, and presentation order.
+
+~~~bash
+.venv-agent/bin/python -m agent.replay \
+  --archive-run /path/to/openagri-run \
+  --image-root assets/wiki-v16/images
+~~~
+
+The benchmark used two A800 GPUs, each serving an identical Epoch 6 replica with a 65,536-token context, up to eight concurrent sequences, and up to seven images per request. GPU 1 also hosted the reranker. For this layout, give the second replica its own run directory and use `--port 18083 --memory-fraction 0.5`. Pass `--api-base http://127.0.0.1:18082/v1 --api-base http://127.0.0.1:18083/v1` to `agent.run`. Both orders for a given image go to the same replica.
+
+### Run unit tests
+
+~~~bash
+.venv-agent/bin/python -m unittest discover -s tests
+~~~
+
+See the source and license for the bundled Qwen reranker. [Third-party notices](THIRD_PARTY.md)
