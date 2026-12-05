@@ -1,0 +1,4495 @@
+{
+  "Disease_pest_dataset_seg_wiki::N04002": {
+    "canonical_class_code": "N04001",
+    "english_name": "apple black rot",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "tomato early blight"
+    ],
+    "similar_chinese_classes": [
+      "番茄早疫病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04002_apple_Botryosphaeria_obtusa_001.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04003": {
+    "canonical_class_code": "N04002",
+    "english_name": "apple cedar apple rust",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "cherry brown spot",
+      "fig rust leaf",
+      "corn common rust"
+    ],
+    "similar_chinese_classes": [
+      "樱桃褐斑病",
+      "无花果锈病",
+      "玉米普通锈病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04003_apple_Gymnosporangium_juniperi_virginianae_001.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04018": {
+    "canonical_class_code": "N04075",
+    "english_name": "bell pepper bacterial spot",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "pepper leaf spot",
+      "apple fruit scab"
+    ],
+    "similar_chinese_classes": [
+      "辣椒叶斑病",
+      "苹果果实黑星病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04018_bell_pepper_Xanthomonas_euvesicatoria_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04018_bell_pepper_Xanthomonas_euvesicatoria_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04037": {
+    "canonical_class_code": "N04032",
+    "english_name": "cherry powdery mildew",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "apple powdery mildew",
+      "strawberry powdery mildew leaf",
+      "tomato early blight"
+    ],
+    "similar_chinese_classes": [
+      "苹果白粉病",
+      "草莓白粉病叶片",
+      "番茄早疫病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04037_cherry_Podosphaera_clandestina_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04037_cherry_Podosphaera_clandestina_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04038": {
+    "canonical_class_code": "N04038",
+    "english_name": "citrus greening",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "citrus canker",
+      "apple frog eye leaf spot",
+      "citrus fruit cracking"
+    ],
+    "similar_chinese_classes": [
+      "柑橘溃疡病",
+      "苹果蛙眼叶斑病",
+      "柑橘裂果"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04038_citrus_Candidatus_Liberibacter_asiaticus_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04038_citrus_Candidatus_Liberibacter_asiaticus_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04039": {
+    "canonical_class_code": "N04035",
+    "english_name": "citrus canker",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "citrus scab",
+      "apple fruit scab",
+      "citrus greening"
+    ],
+    "similar_chinese_classes": [
+      "柑橘疮痂病",
+      "苹果果实黑星病",
+      "柑橘黄龙病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04039_citrus_Xanthomonas_citri_subsp_citri_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04039_citrus_Xanthomonas_citri_subsp_citri_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04043": {
+    "canonical_class_code": "N04042",
+    "english_name": "corn gray leaf spot (cercospora leaf spot)",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "southern corn leaf blight (cochliobolus heterostrophus)",
+      "corn pests nibble"
+    ],
+    "similar_chinese_classes": [
+      "玉米小斑病",
+      "玉米害虫啃食"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04043_corn_Cercospora_zeae_maydis_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04043_corn_Cercospora_zeae_maydis_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04046": {
+    "canonical_class_code": "N04044",
+    "english_name": "corn common smut ustilago maydis",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "corn ear rot",
+      "corn rough dwarf disease mrdd",
+      "rice false smut ustilaginoidea virens"
+    ],
+    "similar_chinese_classes": [
+      "玉米穗腐病",
+      "玉米粗缩病",
+      "水稻稻曲病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04046_corn_Ustilago_maydis_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04046_corn_Ustilago_maydis_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04056": {
+    "canonical_class_code": "N04063",
+    "english_name": "grape black rot",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "grape anthracnose",
+      "grape gray mold",
+      "potato bacterial ring rot"
+    ],
+    "similar_chinese_classes": [
+      "葡萄炭疽病",
+      "葡萄灰霉病",
+      "马铃薯环腐病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04056_grape_Guignardia_bidwellii_001.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04057": {
+    "canonical_class_code": "N04059",
+    "english_name": "grape downy mildew leaf",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "grape leaf mite disease",
+      "grape brown spot disease"
+    ],
+    "similar_chinese_classes": [
+      "葡萄叶螨病",
+      "葡萄褐斑病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04057_grape_Plasmopara_viticola_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04057_grape_Plasmopara_viticola_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04065": {
+    "canonical_class_code": "N04086",
+    "english_name": "potato early blight",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "tomato early blight",
+      "potato late blight"
+    ],
+    "similar_chinese_classes": [
+      "番茄早疫病",
+      "马铃薯晚疫病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04065_potato_Alternaria_solani_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04065_potato_Alternaria_solani_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04066": {
+    "canonical_class_code": "N04087",
+    "english_name": "potato late blight",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "potato early blight",
+      "tomato early blight",
+      "tomato late blight"
+    ],
+    "similar_chinese_classes": [
+      "马铃薯早疫病",
+      "番茄早疫病",
+      "番茄晚疫病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04066_potato_Phytophthora_infestans_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04066_potato_Phytophthora_infestans_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04067": {
+    "canonical_class_code": "N04091",
+    "english_name": "rice blast (magnaporthe oryzae)",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "rice brown spot bipolaris oryzae",
+      "rice sheath blight (rhizoctonia solani)",
+      "rice panicle blight (fusarium spp )"
+    ],
+    "similar_chinese_classes": [
+      "水稻胡麻斑病",
+      "水稻纹枯病",
+      "水稻穗腐病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04067_rice_Magnaporthe_oryzae_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04067_rice_Magnaporthe_oryzae_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04068": {
+    "canonical_class_code": "N04095",
+    "english_name": "rice sheath blight (rhizoctonia solani)",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "rice brown spot bipolaris oryzae",
+      "rice panicle blight (fusarium spp )",
+      "rice blast (magnaporthe oryzae)"
+    ],
+    "similar_chinese_classes": [
+      "水稻胡麻斑病",
+      "水稻穗腐病",
+      "水稻稻瘟病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04068_rice_Rhizoctonia_solani_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04068_rice_Rhizoctonia_solani_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04069": {
+    "canonical_class_code": "N04111",
+    "english_name": "tomato early blight",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "tomato blight",
+      "tomato late blight",
+      "potato black scurf"
+    ],
+    "similar_chinese_classes": [
+      "番茄枯叶病",
+      "番茄晚疫病",
+      "马铃薯黑痣病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04069_tomato_Alternaria_solani_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04069_tomato_Alternaria_solani_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04070": {
+    "canonical_class_code": "N04120",
+    "english_name": "tomato leaf mold",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "tomato early blight",
+      "tomato late blight",
+      "tomato oidium neolycopersici"
+    ],
+    "similar_chinese_classes": [
+      "番茄早疫病",
+      "番茄晚疫病",
+      "番茄白粉病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04070_tomato_Passalora_fulva_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04070_tomato_Passalora_fulva_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04071": {
+    "canonical_class_code": "N04118",
+    "english_name": "tomato late blight",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "tomato anthracnose",
+      "tomato pseudomonas syringae pv tomato",
+      "tomato gray mold"
+    ],
+    "similar_chinese_classes": [
+      "番茄炭疽病",
+      "番茄细菌性斑点病",
+      "番茄灰霉病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04071_tomato_Phytophthora_infestans_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04071_tomato_Phytophthora_infestans_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04074": {
+    "canonical_class_code": "N04140",
+    "english_name": "wheat fusarium head blight (fusarium graminearum)",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "wheat bacterial black chaff xanthomonas translucens",
+      "wheat glume blotch parastagonospora nodorum",
+      "wheat stem rust (puccinia graminis)"
+    ],
+    "similar_chinese_classes": [
+      "小麦细菌性黑颖病",
+      "小麦叶枯病",
+      "小麦秆锈病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04074_wheat_Fusarium_graminearum_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04074_wheat_Fusarium_graminearum_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04075": {
+    "canonical_class_code": "N04143",
+    "english_name": "wheat stem rust (puccinia graminis)",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "rice sheath blight (rhizoctonia solani)",
+      "wheat glume blotch parastagonospora nodorum",
+      "wheat stripe rust"
+    ],
+    "similar_chinese_classes": [
+      "水稻纹枯病",
+      "小麦叶枯病",
+      "小麦条锈病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04075_wheat_Puccinia_graminis_f_sp_tritici_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04075_wheat_Puccinia_graminis_f_sp_tritici_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04076": {
+    "canonical_class_code": "N04144",
+    "english_name": "wheat stripe rust",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "corn northern leaf blight"
+    ],
+    "similar_chinese_classes": [
+      "玉米叶片大斑病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04076_wheat_Puccinia_striiformis_f_sp_tritici_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04076_wheat_Puccinia_striiformis_f_sp_tritici_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N04077": {
+    "canonical_class_code": "N04139",
+    "english_name": "wheat bacterial black chaff xanthomonas translucens",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "wheat sharp eyespot rhizoctonia cerealis",
+      "wheat fusarium head blight (fusarium graminearum)",
+      "tomato anthracnose"
+    ],
+    "similar_chinese_classes": [
+      "小麦纹枯病",
+      "小麦赤霉病",
+      "番茄炭疽病"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N04077_wheat_Ustilago_tritici_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N04077_wheat_Ustilago_tritici_002.jpg",
+      "Disease_pest_dataset_seg_wiki_N04077_wheat_Ustilago_tritici_003.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N05081": {
+    "canonical_class_code": "N05041",
+    "english_name": "myzus persicae",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "nilaparvata lugens",
+      "jute aphid",
+      "jute red mite"
+    ],
+    "similar_chinese_classes": [
+      "褐飞虱",
+      "黄麻蚜虫",
+      "黄麻红螨"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N05081_Myzus_persicae_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N05081_Myzus_persicae_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N05083": {
+    "canonical_class_code": "N05042",
+    "english_name": "nephotettix cincticeps",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "cicadella viridis"
+    ],
+    "similar_chinese_classes": [
+      "斑叶蝉"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N05083_Nephotettix_cincticeps_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N05083_Nephotettix_cincticeps_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N05092": {
+    "canonical_class_code": "N05030",
+    "english_name": "helicoverpa armigera adult",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "mamestra brassicae"
+    ],
+    "similar_chinese_classes": [
+      "甘蓝夜蛾"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N05092_Helicoverpa_armigera_001.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N05097": {
+    "canonical_class_code": "N05043",
+    "english_name": "nilaparvata lugens",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "myzus persicae",
+      "plutella xylostella"
+    ],
+    "similar_chinese_classes": [
+      "桃蚜",
+      "小菜蛾"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N05097_Nilaparvata_lugens_001.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N05102": {
+    "canonical_class_code": "N05066",
+    "english_name": "tetranychus urticae",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "tetranychus cinnabarinus",
+      "myzus persicae",
+      "rhopalosiphum maidis"
+    ],
+    "similar_chinese_classes": [
+      "红蜘蛛",
+      "桃蚜",
+      "玉米蚜"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N05102_Tetranychus_urticae_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N05102_Tetranychus_urticae_002.jpg"
+    ]
+  },
+  "Disease_pest_dataset_seg_wiki::N05103": {
+    "canonical_class_code": "N05030",
+    "english_name": "helicoverpa armigera adult",
+    "source_dataset": "Disease_pest_dataset_seg_wiki",
+    "similar_english_classes": [
+      "helicoverpa armigera larva"
+    ],
+    "similar_chinese_classes": [
+      "棉铃虫幼体"
+    ],
+    "local_reference_images": [
+      "Disease_pest_dataset_seg_wiki_N05103_Trichoplusia_ni_001.jpg",
+      "Disease_pest_dataset_seg_wiki_N05103_Trichoplusia_ni_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04001": {
+    "canonical_class_code": "N04001",
+    "english_name": "apple black rot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato early blight"
+    ],
+    "similar_chinese_classes": [
+      "番茄早疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04001_Apple_Black_Rot_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04002": {
+    "canonical_class_code": "N04002",
+    "english_name": "apple cedar apple rust",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cherry brown spot",
+      "fig rust leaf",
+      "corn common rust"
+    ],
+    "similar_chinese_classes": [
+      "樱桃褐斑病",
+      "无花果锈病",
+      "玉米普通锈病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04002_Apple_Cedar_Apple_Rust_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04003": {
+    "canonical_class_code": "N04003",
+    "english_name": "apple frog eye leaf spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apple leaf healthy",
+      "apple black rot"
+    ],
+    "similar_chinese_classes": [
+      "苹果健康叶片",
+      "苹果黑腐病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04003_Apple_frog_eye_leaf_spot_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04004": {
+    "canonical_class_code": "N04004",
+    "english_name": "apple fruit cracking",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apple ring rot",
+      "strawberry fruit cracking",
+      "apple anthracnose"
+    ],
+    "similar_chinese_classes": [
+      "苹果轮纹病",
+      "草莓裂果病",
+      "苹果炭疽病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04004_Apple_Fruit_Cracking_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04005": {
+    "canonical_class_code": "N04005",
+    "english_name": "apple fruit scab",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apple ring rot",
+      "citrus scab"
+    ],
+    "similar_chinese_classes": [
+      "苹果轮纹病",
+      "柑橘疮痂病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04005_Apple_Fruit_Scab_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04006": {
+    "canonical_class_code": "N04006",
+    "english_name": "apple leaf healthy",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apple frog eye leaf spot",
+      "apple powdery mildew"
+    ],
+    "similar_chinese_classes": [
+      "苹果蛙眼叶斑病",
+      "苹果白粉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04006_Apple_Leaf_Healthy_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04007": {
+    "canonical_class_code": "N04007",
+    "english_name": "apple leaf scab",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apple black rot",
+      "potato early blight",
+      "apple cedar apple rust"
+    ],
+    "similar_chinese_classes": [
+      "苹果黑腐病",
+      "马铃薯早疫病",
+      "苹果雪松锈病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04007_Apple_Leaf_scab_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04008": {
+    "canonical_class_code": "N04008",
+    "english_name": "apple mosaic virus disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apple anthracnose",
+      "apple black rot"
+    ],
+    "similar_chinese_classes": [
+      "苹果炭疽病",
+      "苹果黑腐病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04008_Apple_Mosaic_Virus_Disease_001.jpg",
+      "agri_disease_pest_wiki_N04008_Apple_Mosaic_Virus_Disease_002.jpg",
+      "agri_disease_pest_wiki_N04008_Apple_Mosaic_Virus_Disease_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04009": {
+    "canonical_class_code": "N04009",
+    "english_name": "apple powdery mildew",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape downy mildew leaf",
+      "apple leaf healthy"
+    ],
+    "similar_chinese_classes": [
+      "葡萄霜霉病",
+      "苹果健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04009_Apple_powdery_mildew_001.jpg",
+      "agri_disease_pest_wiki_N04009_Apple_powdery_mildew_002.jpg",
+      "agri_disease_pest_wiki_N04009_Apple_powdery_mildew_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04010": {
+    "canonical_class_code": "N04010",
+    "english_name": "apple ring rot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apple anthracnose",
+      "apple fruit cracking",
+      "apple fruit scab"
+    ],
+    "similar_chinese_classes": [
+      "苹果炭疽病",
+      "苹果裂果",
+      "苹果果实黑星病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04010_Apple_Ring_Rot_001.jpg",
+      "agri_disease_pest_wiki_N04010_Apple_Ring_Rot_002.jpg",
+      "agri_disease_pest_wiki_N04010_Apple_Ring_Rot_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04011": {
+    "canonical_class_code": "N04011",
+    "english_name": "apple anthracnose",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apple ring rot",
+      "apple fruit cracking",
+      "apple mosaic virus disease"
+    ],
+    "similar_chinese_classes": [
+      "苹果轮纹病",
+      "苹果裂果",
+      "苹果花叶病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04011_Apple_Rot_001.jpg",
+      "agri_disease_pest_wiki_N04011_Apple_Rot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04012": {
+    "canonical_class_code": "N04012",
+    "english_name": "apricot blight leaf disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "fig leaf blight",
+      "pear fire blight",
+      "cherry leaf scorch"
+    ],
+    "similar_chinese_classes": [
+      "无花果叶枯病",
+      "梨火疫病",
+      "樱桃叶枯病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04012_Apricot_blight_leaf_disease_001.jpg",
+      "agri_disease_pest_wiki_N04012_Apricot_blight_leaf_disease_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04013": {
+    "canonical_class_code": "N04013",
+    "english_name": "healthy apricot leaves",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "healthy pear leaf",
+      "fig normal leaf",
+      "apricot shot hole"
+    ],
+    "similar_chinese_classes": [
+      "梨健康叶片",
+      "无花果健康叶片",
+      "杏穿孔病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04013_Apricot_Normal_001.jpg",
+      "agri_disease_pest_wiki_N04013_Apricot_Normal_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04014": {
+    "canonical_class_code": "N04014",
+    "english_name": "apricot shot hole",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cherry shot hole disease",
+      "pear black spot"
+    ],
+    "similar_chinese_classes": [
+      "樱桃穿孔病",
+      "梨黑斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04014_Apricot_shot_hole_001.jpg",
+      "agri_disease_pest_wiki_N04014_Apricot_shot_hole_002.jpg",
+      "agri_disease_pest_wiki_N04014_Apricot_shot_hole_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04015": {
+    "canonical_class_code": "N04015",
+    "english_name": "bean fungal leaf disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "bean rust",
+      "walnut anthracnose"
+    ],
+    "similar_chinese_classes": [
+      "豆子锈病",
+      "核桃炭疽病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04015_Bean_Fungal_leaf_disease_001.jpg",
+      "agri_disease_pest_wiki_N04015_Bean_Fungal_leaf_disease_002.png",
+      "agri_disease_pest_wiki_N04015_Bean_Fungal_leaf_disease_003.png"
+    ]
+  },
+  "agri_disease_pest_wiki::N04016": {
+    "canonical_class_code": "N04016",
+    "english_name": "healthy bean leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "bean rust",
+      "bean shot hole"
+    ],
+    "similar_chinese_classes": [
+      "豆子锈病",
+      "豆子虫洞"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04016_Bean_Normal_leaf_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04017": {
+    "canonical_class_code": "N04017",
+    "english_name": "bean rust",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "bean fungal leaf disease",
+      "healthy bean leaf",
+      "pear black spot"
+    ],
+    "similar_chinese_classes": [
+      "豆类真菌性叶部病害",
+      "豆子健康叶片",
+      "梨黑斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04017_Bean_rust_001.jpg",
+      "agri_disease_pest_wiki_N04017_Bean_rust_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04018": {
+    "canonical_class_code": "N04018",
+    "english_name": "bean shot hole",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "bean rust",
+      "healthy bean leaf",
+      "grape shot hole"
+    ],
+    "similar_chinese_classes": [
+      "豆子锈病",
+      "豆子健康叶片",
+      "葡萄虫洞病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04018_Bean_shot_hole_001.jpg",
+      "agri_disease_pest_wiki_N04018_Bean_shot_hole_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04019": {
+    "canonical_class_code": "N04019",
+    "english_name": "soybean healthy leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "healthy strawberry leaf",
+      "tomato leaf healthy",
+      "grape leaf healthy"
+    ],
+    "similar_chinese_classes": [
+      "草莓健康叶片",
+      "番茄健康叶片",
+      "葡萄健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04019_Bean_Leaf_healthy_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04020": {
+    "canonical_class_code": "N04020",
+    "english_name": "carambola anthracnose disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "carambola fruit borer disease",
+      "carambola bed bugs disease",
+      "carambola early blight disease"
+    ],
+    "similar_chinese_classes": [
+      "杨桃蛀虫病",
+      "杨桃臭虫病",
+      "杨桃早疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04020_Carambola_Anthracnose_Disease_001.jpg",
+      "agri_disease_pest_wiki_N04020_Carambola_Anthracnose_Disease_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04021": {
+    "canonical_class_code": "N04021",
+    "english_name": "carambola bed bugs disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "carambola fruit borer disease",
+      "carambola anthracnose disease",
+      "carambola early blight disease"
+    ],
+    "similar_chinese_classes": [
+      "杨桃蛀虫病",
+      "杨桃炭疽病",
+      "杨桃早疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04021_Carambola_Bed_Bugs_Disease_001.jpg",
+      "agri_disease_pest_wiki_N04021_Carambola_Bed_Bugs_Disease_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04022": {
+    "canonical_class_code": "N04022",
+    "english_name": "carambola early blight disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "carambola stem borer disease",
+      "carambola fruit borer disease",
+      "apricot blight leaf disease"
+    ],
+    "similar_chinese_classes": [
+      "杨桃螟虫病",
+      "杨桃蛀虫病",
+      "杏叶枯病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04022_Carambola_Early_Blight_Disease_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04023": {
+    "canonical_class_code": "N04023",
+    "english_name": "carambola fruit borer disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "carambola anthracnose disease",
+      "carambola bed bugs disease",
+      "carambola early blight disease"
+    ],
+    "similar_chinese_classes": [
+      "杨桃炭疽病",
+      "杨桃臭虫病",
+      "杨桃早疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04023_Carambola_Fruit_Borer_Disease_001.jpg",
+      "agri_disease_pest_wiki_N04023_Carambola_Fruit_Borer_Disease_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04024": {
+    "canonical_class_code": "N04024",
+    "english_name": "carambola healthy leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "soybean healthy leaf",
+      "healthy pear leaf",
+      "carambola hooded hopper insect disease"
+    ],
+    "similar_chinese_classes": [
+      "大豆健康叶片",
+      "梨健康叶片",
+      "杨桃盲蝽虫害"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04024_Carambola_Healthy_Leaf_001.jpg",
+      "agri_disease_pest_wiki_N04024_Carambola_Healthy_Leaf_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04025": {
+    "canonical_class_code": "N04025",
+    "english_name": "carambola hooded hopper insect disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "carambola early blight disease",
+      "carambola anthracnose disease",
+      "carambola fruit borer disease"
+    ],
+    "similar_chinese_classes": [
+      "杨桃早疫病",
+      "杨桃炭疽病",
+      "杨桃蛀虫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04025_Carambola_Hooded_Hopper_Insect_Disease_001.jpg",
+      "agri_disease_pest_wiki_N04025_Carambola_Hooded_Hopper_Insect_Disease_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04026": {
+    "canonical_class_code": "N04026",
+    "english_name": "carambola stem borer disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "walnut gumosis",
+      "carambola early blight disease",
+      "carambola fruit borer disease"
+    ],
+    "similar_chinese_classes": [
+      "核桃流胶病",
+      "杨桃早疫病",
+      "杨桃蛀虫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04026_Carambola_Stem_Borer_Disease_001.jpg",
+      "agri_disease_pest_wiki_N04026_Carambola_Stem_Borer_Disease_002.jpg",
+      "agri_disease_pest_wiki_N04026_Carambola_Stem_Borer_Disease_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04027": {
+    "canonical_class_code": "N04027",
+    "english_name": "cherry brown spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "fig brown spot",
+      "cherry shot hole disease"
+    ],
+    "similar_chinese_classes": [
+      "无花果褐斑病",
+      "樱桃穿孔病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04027_Cherry_brown_spot_001.jpg",
+      "agri_disease_pest_wiki_N04027_Cherry_brown_spot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04028": {
+    "canonical_class_code": "N04028",
+    "english_name": "cherry leaf scorch",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cherry brown spot",
+      "apricot blight leaf disease",
+      "pear fire blight"
+    ],
+    "similar_chinese_classes": [
+      "樱桃褐斑病",
+      "杏叶枯病",
+      "梨火疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04028_Cherry_Leaf_Scorch_001.jpg",
+      "agri_disease_pest_wiki_N04028_Cherry_Leaf_Scorch_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04029": {
+    "canonical_class_code": "N04029",
+    "english_name": "cherry normal leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "healthy pear leaf",
+      "cherry brown spot",
+      "healthy peach leaf"
+    ],
+    "similar_chinese_classes": [
+      "梨健康叶片",
+      "樱桃褐斑病",
+      "桃子健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04029_Cherry_Normal_leaf_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04030": {
+    "canonical_class_code": "N04030",
+    "english_name": "cherry purple leaf spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape brown spot disease",
+      "cherry brown spot",
+      "cherry leaf scorch"
+    ],
+    "similar_chinese_classes": [
+      "葡萄褐斑病",
+      "樱桃褐斑病",
+      "樱桃叶枯病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04030_Cherry_purple_leaf_spot_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04031": {
+    "canonical_class_code": "N04029",
+    "english_name": "cherry normal leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "healthy pear leaf",
+      "cherry brown spot",
+      "healthy peach leaf"
+    ],
+    "similar_chinese_classes": [
+      "梨健康叶片",
+      "樱桃褐斑病",
+      "桃子健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04031_Cherry_healthy_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04032": {
+    "canonical_class_code": "N04032",
+    "english_name": "cherry powdery mildew",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apple powdery mildew",
+      "strawberry powdery mildew leaf",
+      "tomato early blight"
+    ],
+    "similar_chinese_classes": [
+      "苹果白粉病",
+      "草莓白粉病叶片",
+      "番茄早疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04032_Cherry_Powdery_Mildew_001.jpg",
+      "agri_disease_pest_wiki_N04032_Cherry_Powdery_Mildew_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04033": {
+    "canonical_class_code": "N04033",
+    "english_name": "cherry shot hole disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cherry brown spot",
+      "apricot shot hole",
+      "pear black spot"
+    ],
+    "similar_chinese_classes": [
+      "樱桃褐斑病",
+      "杏穿孔病",
+      "梨黑斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04033_Cherry_shot_hole_disease_001.jpg",
+      "agri_disease_pest_wiki_N04033_Cherry_shot_hole_disease_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04034": {
+    "canonical_class_code": "N04034",
+    "english_name": "citrus black spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "citrus canker",
+      "apple fruit scab",
+      "pomegranate anthracnose"
+    ],
+    "similar_chinese_classes": [
+      "柑橘溃疡病",
+      "苹果果实黑星病",
+      "石榴炭疽病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04034_Citrus_Black_Spot_001.jpg",
+      "agri_disease_pest_wiki_N04034_Citrus_Black_Spot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04035": {
+    "canonical_class_code": "N04035",
+    "english_name": "citrus canker",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "citrus black spot",
+      "citrus scab",
+      "apple fruit scab"
+    ],
+    "similar_chinese_classes": [
+      "柑橘黑斑病",
+      "柑橘疮痂病",
+      "苹果果实黑星病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04035_Citrus_Canker_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04036": {
+    "canonical_class_code": "N04036",
+    "english_name": "citrus anthracnose",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato anthracnose",
+      "citrus scab",
+      "tomato pseudomonas syringae pv tomato"
+    ],
+    "similar_chinese_classes": [
+      "番茄炭疽病",
+      "柑橘疮痂病",
+      "番茄细菌性斑点病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04036_Citrus_Anthracnose_001.jpg",
+      "agri_disease_pest_wiki_N04036_Citrus_Anthracnose_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04037": {
+    "canonical_class_code": "N04037",
+    "english_name": "citrus fruit cracking",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "citrus scab",
+      "citrus canker",
+      "citrus greening"
+    ],
+    "similar_chinese_classes": [
+      "柑橘疮痂病",
+      "柑橘溃疡病",
+      "柑橘黄龙病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04037_Citrus_Fruit_Cracking_001.jpg",
+      "agri_disease_pest_wiki_N04037_Citrus_Fruit_Cracking_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04038": {
+    "canonical_class_code": "N04038",
+    "english_name": "citrus greening",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "citrus canker",
+      "apple frog eye leaf spot",
+      "citrus fruit cracking"
+    ],
+    "similar_chinese_classes": [
+      "柑橘溃疡病",
+      "苹果蛙眼叶斑病",
+      "柑橘裂果"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04038_Citrus_greening_001.jpg",
+      "agri_disease_pest_wiki_N04038_Citrus_greening_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04039": {
+    "canonical_class_code": "N04039",
+    "english_name": "citrus scab",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "citrus canker",
+      "citrus fruit cracking",
+      "apple fruit scab"
+    ],
+    "similar_chinese_classes": [
+      "柑橘溃疡病",
+      "柑橘裂果",
+      "苹果果实黑星病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04039_Citrus_Scab_001.jpg",
+      "agri_disease_pest_wiki_N04039_Citrus_Scab_002.jpg",
+      "agri_disease_pest_wiki_N04039_Citrus_Scab_003.jpg",
+      "agri_disease_pest_wiki_N04039_Citrus_Scab_004.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04040": {
+    "canonical_class_code": "N04040",
+    "english_name": "corn pests nibble",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn gray leaf spot (cercospora leaf spot)",
+      "corn northern leaf blight"
+    ],
+    "similar_chinese_classes": [
+      "玉米灰斑病",
+      "玉米叶片大斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04040_Corn_pests_nibble_001.jpg",
+      "agri_disease_pest_wiki_N04040_Corn_pests_nibble_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04041": {
+    "canonical_class_code": "N04041",
+    "english_name": "corn brown spot physoderma maydis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "rice brown spot bipolaris oryzae",
+      "southern corn leaf blight (cochliobolus heterostrophus)"
+    ],
+    "similar_chinese_classes": [
+      "水稻胡麻斑病",
+      "玉米小斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04041_Corn_Brown_Spot_Physoderma_maydis_001.jpg",
+      "agri_disease_pest_wiki_N04041_Corn_Brown_Spot_Physoderma_maydis_002.jpg",
+      "agri_disease_pest_wiki_N04041_Corn_Brown_Spot_Physoderma_maydis_003.jpg",
+      "v14_N04041_4e50f8d81a37d715b45d.jpg",
+      "v14_N04041_04fec6980e65c7434665.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04042": {
+    "canonical_class_code": "N04042",
+    "english_name": "corn gray leaf spot (cercospora leaf spot)",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "southern corn leaf blight (cochliobolus heterostrophus)",
+      "corn pests nibble"
+    ],
+    "similar_chinese_classes": [
+      "玉米小斑病",
+      "玉米害虫啃食"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04042_Corn_Cercospora_leaf_spot_Gray_leaf_spot_001.jpg",
+      "agri_disease_pest_wiki_N04042_Corn_Cercospora_leaf_spot_Gray_leaf_spot_002.jpg",
+      "agri_disease_pest_wiki_N04042_Corn_Cercospora_leaf_spot_Gray_leaf_spot_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04043": {
+    "canonical_class_code": "N04043",
+    "english_name": "corn common rust",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn gray leaf spot (cercospora leaf spot)",
+      "corn northern leaf blight",
+      "strawberry leaf scorch"
+    ],
+    "similar_chinese_classes": [
+      "玉米灰斑病",
+      "玉米叶片大斑病",
+      "草莓叶焦病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04043_Corn_Common_rust_001.jpg",
+      "agri_disease_pest_wiki_N04043_Corn_Common_rust_002.jpg",
+      "v14_N04043_e075e2b9724dbb95cb81.jpg",
+      "v14_N04043_c59bf35e0e0b7f14a689.jpg",
+      "v14_N04043_e79bb7da7682cfd3f0d2.jpg",
+      "v14_N04043_734d4bcf1d310f906598.jpg",
+      "v14_N04043_5369484673193a95e082.jpg",
+      "v14_N04043_a0d07819b697887c011f.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04044": {
+    "canonical_class_code": "N04044",
+    "english_name": "corn common smut ustilago maydis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn ear rot",
+      "corn rough dwarf disease mrdd",
+      "rice false smut ustilaginoidea virens"
+    ],
+    "similar_chinese_classes": [
+      "玉米穗腐病",
+      "玉米粗缩病",
+      "水稻稻曲病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04044_Corn_Common_Smut_Ustilago_maydis_001.jpg",
+      "agri_disease_pest_wiki_N04044_Corn_Common_Smut_Ustilago_maydis_002.jpg",
+      "agri_disease_pest_wiki_N04044_Corn_Common_Smut_Ustilago_maydis_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04045": {
+    "canonical_class_code": "N04045",
+    "english_name": "corn ear rot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn common smut ustilago maydis",
+      "corn gray leaf spot (cercospora leaf spot)",
+      "corn brown spot physoderma maydis"
+    ],
+    "similar_chinese_classes": [
+      "玉米瘤黑粉病",
+      "玉米灰斑病",
+      "玉米褐斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04045_Corn_Ear_Rot_001.jpg",
+      "agri_disease_pest_wiki_N04045_Corn_Ear_Rot_002.jpg",
+      "agri_disease_pest_wiki_N04045_Corn_Ear_Rot_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04046": {
+    "canonical_class_code": "N04046",
+    "english_name": "corn healthy leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn gray leaf spot (cercospora leaf spot)",
+      "corn northern leaf blight",
+      "grape leaf healthy"
+    ],
+    "similar_chinese_classes": [
+      "玉米灰斑病",
+      "玉米叶片大斑病",
+      "葡萄健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04046_Corn_Healthy_001.jpg",
+      "agri_disease_pest_wiki_N04046_Corn_Healthy_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04047": {
+    "canonical_class_code": "N04047",
+    "english_name": "corn northern leaf blight",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn gray leaf spot (cercospora leaf spot)",
+      "southern corn leaf blight (cochliobolus heterostrophus)"
+    ],
+    "similar_chinese_classes": [
+      "玉米灰斑病",
+      "玉米小斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04047_Corn_Northern_Leaf_Blight_001.jpg",
+      "agri_disease_pest_wiki_N04047_Corn_Northern_Leaf_Blight_002.jpg",
+      "agri_disease_pest_wiki_N04047_Corn_Northern_Leaf_Blight_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04048": {
+    "canonical_class_code": "N04048",
+    "english_name": "corn root rot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn sheath blight rhizoctonia solani",
+      "corn rough dwarf disease mrdd",
+      "corn common smut ustilago maydis"
+    ],
+    "similar_chinese_classes": [
+      "玉米纹枯病",
+      "玉米粗缩病",
+      "玉米瘤黑粉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04048_Corn_Root_Rot_001.jpg",
+      "agri_disease_pest_wiki_N04048_Corn_Root_Rot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04049": {
+    "canonical_class_code": "N04049",
+    "english_name": "corn rough dwarf disease mrdd",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn stalk rot",
+      "corn gray leaf spot (cercospora leaf spot)",
+      "wheat sharp eyespot rhizoctonia cerealis"
+    ],
+    "similar_chinese_classes": [
+      "玉米青枯病 茎基腐病",
+      "玉米灰斑病",
+      "小麦纹枯病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04049_Corn_Rough_Dwarf_Disease_MRDD_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04050": {
+    "canonical_class_code": "N04050",
+    "english_name": "corn sheath blight rhizoctonia solani",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "southern corn leaf blight (cochliobolus heterostrophus)",
+      "corn common smut ustilago maydis",
+      "wheat stem rust (puccinia graminis)"
+    ],
+    "similar_chinese_classes": [
+      "玉米小斑病",
+      "玉米瘤黑粉病",
+      "小麦秆锈病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04050_Corn_Sheath_Blight_Rhizoctonia_solani_001.jpg",
+      "agri_disease_pest_wiki_N04050_Corn_Sheath_Blight_Rhizoctonia_solani_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04051": {
+    "canonical_class_code": "N04051",
+    "english_name": "southern corn leaf blight (cochliobolus heterostrophus)",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn sheath blight rhizoctonia solani",
+      "wheat glume blotch parastagonospora nodorum",
+      "wheat yellow mosaic virus disease"
+    ],
+    "similar_chinese_classes": [
+      "玉米纹枯病",
+      "小麦叶枯病",
+      "小麦黄花叶病毒病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04051_Corn_Southern_Corn_Leaf_Blight_Cochliobolus_heterostrophus_001.jpg",
+      "agri_disease_pest_wiki_N04051_Corn_Southern_Corn_Leaf_Blight_Cochliobolus_heterostrophus_002.jpg",
+      "agri_disease_pest_wiki_N04051_Corn_Southern_Corn_Leaf_Blight_Cochliobolus_heterostrophus_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04052": {
+    "canonical_class_code": "N04052",
+    "english_name": "corn stalk rot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn sheath blight rhizoctonia solani",
+      "corn rough dwarf disease mrdd",
+      "corn root rot"
+    ],
+    "similar_chinese_classes": [
+      "玉米纹枯病",
+      "玉米粗缩病",
+      "玉米根腐病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04052_Corn_Stalk_Rot_001.jpg",
+      "agri_disease_pest_wiki_N04052_Corn_Stalk_Rot_002.jpg",
+      "agri_disease_pest_wiki_N04052_Corn_Stalk_Rot_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04053": {
+    "canonical_class_code": "N04053",
+    "english_name": "fig leaf blight",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apricot blight leaf disease",
+      "grape brown spot disease",
+      "fig brown spot"
+    ],
+    "similar_chinese_classes": [
+      "杏叶枯病",
+      "葡萄褐斑病",
+      "无花果褐斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04053_Fig_Blight_leaf_disease_001.jpg",
+      "agri_disease_pest_wiki_N04053_Fig_Blight_leaf_disease_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04054": {
+    "canonical_class_code": "N04054",
+    "english_name": "fig brown spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape brown spot disease",
+      "fig rust leaf",
+      "cherry brown spot"
+    ],
+    "similar_chinese_classes": [
+      "葡萄褐斑病",
+      "无花果锈病",
+      "樱桃褐斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04054_Fig_Brown_spot_001.jpg",
+      "agri_disease_pest_wiki_N04054_Fig_Brown_spot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04055": {
+    "canonical_class_code": "N04055",
+    "english_name": "fig normal leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "healthy apricot leaves",
+      "apricot shot hole",
+      "healthy pear leaf"
+    ],
+    "similar_chinese_classes": [
+      "杏健康叶片",
+      "杏穿孔病",
+      "梨健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04055_Fig_normal_leaf_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04056": {
+    "canonical_class_code": "N04056",
+    "english_name": "fig rust leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape brown spot disease",
+      "fig brown spot",
+      "walnut red rust"
+    ],
+    "similar_chinese_classes": [
+      "葡萄褐斑病",
+      "无花果褐斑病",
+      "核桃斑点病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04056_Fig_rust_leaf_001.jpg",
+      "agri_disease_pest_wiki_N04056_Fig_rust_leaf_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04057": {
+    "canonical_class_code": "N04057",
+    "english_name": "grape anthracnose",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape black rot",
+      "grape gray mold",
+      "strawberry gray mold"
+    ],
+    "similar_chinese_classes": [
+      "葡萄黑腐病",
+      "葡萄灰霉病",
+      "草莓灰霉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04057_Grape_Anthracnose_001.jpg",
+      "agri_disease_pest_wiki_N04057_Grape_Anthracnose_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04058": {
+    "canonical_class_code": "N04058",
+    "english_name": "grape brown spot disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "fig brown spot",
+      "fig rust leaf",
+      "grape leaf mite disease"
+    ],
+    "similar_chinese_classes": [
+      "无花果褐斑病",
+      "无花果锈病",
+      "葡萄叶螨病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04058_Grape_Brown_spot_leaf_001.jpg",
+      "agri_disease_pest_wiki_N04058_Grape_Brown_spot_leaf_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04059": {
+    "canonical_class_code": "N04059",
+    "english_name": "grape downy mildew leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape leaf mite disease",
+      "grape leaf powdery mildew",
+      "grape brown spot disease"
+    ],
+    "similar_chinese_classes": [
+      "葡萄叶螨病",
+      "葡萄叶片白粉病",
+      "葡萄褐斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04059_Grape_Downy_mildew_leaf_001.jpg",
+      "agri_disease_pest_wiki_N04059_Grape_Downy_mildew_leaf_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04060": {
+    "canonical_class_code": "N04060",
+    "english_name": "grape leaf mite disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape downy mildew leaf",
+      "grape brown spot disease"
+    ],
+    "similar_chinese_classes": [
+      "葡萄霜霉病",
+      "葡萄褐斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04060_Grape_Mites_leaf_disease_001.jpg",
+      "agri_disease_pest_wiki_N04060_Grape_Mites_leaf_disease_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04061": {
+    "canonical_class_code": "N04061",
+    "english_name": "grape leaf powdery mildew",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape downy mildew leaf",
+      "grape shot hole",
+      "grape brown spot disease"
+    ],
+    "similar_chinese_classes": [
+      "葡萄霜霉病",
+      "葡萄虫洞病",
+      "葡萄褐斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04061_Grape_Powdery_mildew_leaf_001.jpg",
+      "agri_disease_pest_wiki_N04061_Grape_Powdery_mildew_leaf_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04062": {
+    "canonical_class_code": "N04062",
+    "english_name": "grape shot hole",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape leaf powdery mildew",
+      "grape brown spot disease",
+      "grape downy mildew leaf"
+    ],
+    "similar_chinese_classes": [
+      "葡萄叶片白粉病",
+      "葡萄褐斑病",
+      "葡萄霜霉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04062_Grape_shot_hole_001.jpg",
+      "agri_disease_pest_wiki_N04062_Grape_shot_hole_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04063": {
+    "canonical_class_code": "N04063",
+    "english_name": "grape black rot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape anthracnose",
+      "grape gray mold",
+      "potato bacterial ring rot"
+    ],
+    "similar_chinese_classes": [
+      "葡萄炭疽病",
+      "葡萄灰霉病",
+      "马铃薯环腐病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04063_Grape_Black_rot_001.jpg",
+      "agri_disease_pest_wiki_N04063_Grape_Black_rot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04064": {
+    "canonical_class_code": "N04064",
+    "english_name": "grape esca",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape black rot",
+      "grape brown spot disease"
+    ],
+    "similar_chinese_classes": [
+      "葡萄黑腐病",
+      "葡萄褐斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04064_Grape_Esca_Black_Measles_001.jpg",
+      "agri_disease_pest_wiki_N04064_Grape_Esca_Black_Measles_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04065": {
+    "canonical_class_code": "N04058",
+    "english_name": "grape brown spot disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "fig brown spot",
+      "fig rust leaf",
+      "grape leaf mite disease"
+    ],
+    "similar_chinese_classes": [
+      "无花果褐斑病",
+      "无花果锈病",
+      "葡萄叶螨病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04065_Grape_Leaf_blight_Isariopsis_Leaf_Spot_001.jpg",
+      "agri_disease_pest_wiki_N04065_Grape_Leaf_blight_Isariopsis_Leaf_Spot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04066": {
+    "canonical_class_code": "N04066",
+    "english_name": "grape leaf healthy",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "healthy strawberry leaf",
+      "grape esca",
+      "grape black rot"
+    ],
+    "similar_chinese_classes": [
+      "草莓健康叶片",
+      "葡萄黑麻病",
+      "葡萄黑腐病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04066_Grape_Leaf_Healthy_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04067": {
+    "canonical_class_code": "N04067",
+    "english_name": "grape gray mold",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape anthracnose",
+      "grape black rot",
+      "rice false smut ustilaginoidea virens"
+    ],
+    "similar_chinese_classes": [
+      "葡萄炭疽病",
+      "葡萄黑腐病",
+      "水稻稻曲病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04067_Grape_Mold_001.jpg",
+      "agri_disease_pest_wiki_N04067_Grape_Mold_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04068": {
+    "canonical_class_code": "N04068",
+    "english_name": "peach bacterial spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "bell pepper bacterial spot",
+      "potato late blight"
+    ],
+    "similar_chinese_classes": [
+      "甜椒细菌性斑点病",
+      "马铃薯晚疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04068_Peach_Bacterial_spot_001.jpg",
+      "agri_disease_pest_wiki_N04068_Peach_Bacterial_spot_002.jpg",
+      "agri_disease_pest_wiki_N04068_Peach_Bacterial_spot_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04069": {
+    "canonical_class_code": "N04069",
+    "english_name": "healthy peach leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cherry normal leaf",
+      "tomato target spot",
+      "raspberry leaf healthy"
+    ],
+    "similar_chinese_classes": [
+      "樱桃健康叶片",
+      "番茄靶斑病",
+      "树莓健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04069_Peach_Leaf_healthy_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04070": {
+    "canonical_class_code": "N04070",
+    "english_name": "pear black spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "healthy pear leaf",
+      "cherry brown spot",
+      "pear fire blight"
+    ],
+    "similar_chinese_classes": [
+      "梨健康叶片",
+      "樱桃褐斑病",
+      "梨火疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04070_Pear_Black_spot_001.jpg",
+      "agri_disease_pest_wiki_N04070_Pear_Black_spot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04071": {
+    "canonical_class_code": "N04071",
+    "english_name": "pear fire blight",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apricot blight leaf disease",
+      "pear black spot",
+      "fig leaf blight"
+    ],
+    "similar_chinese_classes": [
+      "杏叶枯病",
+      "梨黑斑病",
+      "无花果叶枯病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04071_Pear_fire_blight_001.jpg",
+      "agri_disease_pest_wiki_N04071_Pear_fire_blight_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04072": {
+    "canonical_class_code": "N04072",
+    "english_name": "healthy pear leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cherry normal leaf",
+      "pear black spot",
+      "healthy apricot leaves"
+    ],
+    "similar_chinese_classes": [
+      "樱桃健康叶片",
+      "梨黑斑病",
+      "杏健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04072_Pear_Normal_leaf_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04073": {
+    "canonical_class_code": "N04073",
+    "english_name": "pepper anthracnose",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "pepper bacterial wilt",
+      "pepper phytophthora blight",
+      "tomato pseudomonas syringae pv tomato"
+    ],
+    "similar_chinese_classes": [
+      "辣椒青枯病",
+      "辣椒疫病",
+      "番茄细菌性斑点病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04073_Pepper_Anthracnose_001.jpg",
+      "agri_disease_pest_wiki_N04073_Pepper_Anthracnose_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04074": {
+    "canonical_class_code": "N04074",
+    "english_name": "pepper bacterial wilt",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "pepper phytophthora blight",
+      "bell pepper bacterial spot",
+      "pepper anthracnose"
+    ],
+    "similar_chinese_classes": [
+      "辣椒疫病",
+      "甜椒细菌性斑点病",
+      "辣椒炭疽病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04074_Pepper_Bacterial_Wilt_001.jpg",
+      "agri_disease_pest_wiki_N04074_Pepper_Bacterial_Wilt_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04075": {
+    "canonical_class_code": "N04075",
+    "english_name": "bell pepper bacterial spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "pepper leaf spot",
+      "apple fruit scab"
+    ],
+    "similar_chinese_classes": [
+      "辣椒叶斑病",
+      "苹果果实黑星病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04075_Pepper_bell_Bacterial_spot_001.jpg",
+      "agri_disease_pest_wiki_N04075_Pepper_bell_Bacterial_spot_002.webp"
+    ]
+  },
+  "agri_disease_pest_wiki::N04076": {
+    "canonical_class_code": "N04076",
+    "english_name": "pepper bell healthy",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "bell pepper bacterial spot",
+      "tomato target spot",
+      "cherry normal leaf"
+    ],
+    "similar_chinese_classes": [
+      "甜椒细菌性斑点病",
+      "番茄靶斑病",
+      "樱桃健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04076_Pepper_bell_healthy_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04077": {
+    "canonical_class_code": "N04077",
+    "english_name": "pepper leaf spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "potato early blight",
+      "tomato early blight",
+      "strawberry leaf spot"
+    ],
+    "similar_chinese_classes": [
+      "马铃薯早疫病",
+      "番茄早疫病",
+      "草莓叶斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04077_Pepper_Leaf_Spot_001.jpg",
+      "agri_disease_pest_wiki_N04077_Pepper_Leaf_Spot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04078": {
+    "canonical_class_code": "N04078",
+    "english_name": "pepper phytophthora blight",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "pepper bacterial wilt",
+      "tomato bacterial wilt",
+      "pepper anthracnose"
+    ],
+    "similar_chinese_classes": [
+      "辣椒青枯病",
+      "番茄青枯病",
+      "辣椒炭疽病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04078_Pepper_Phytophthora_Blight_001.jpg",
+      "agri_disease_pest_wiki_N04078_Pepper_Phytophthora_Blight_002.jpg",
+      "agri_disease_pest_wiki_N04078_Pepper_Phytophthora_Blight_003.webp"
+    ]
+  },
+  "agri_disease_pest_wiki::N04079": {
+    "canonical_class_code": "N04079",
+    "english_name": "pomegranate alternaria",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "pomegranate bacterial blight",
+      "pomegranate anthracnose",
+      "apple anthracnose"
+    ],
+    "similar_chinese_classes": [
+      "石榴细菌性斑点病",
+      "石榴炭疽病",
+      "苹果炭疽病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04079_Pomegranate_Alternaria_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04080": {
+    "canonical_class_code": "N04080",
+    "english_name": "pomegranate anthracnose",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "pomegranate bacterial blight",
+      "pomegranate alternaria",
+      "apple ring rot"
+    ],
+    "similar_chinese_classes": [
+      "石榴细菌性斑点病",
+      "石榴交链孢菌",
+      "苹果轮纹病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04080_Pomegranate_Anthracnose_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04081": {
+    "canonical_class_code": "N04081",
+    "english_name": "pomegranate bacterial blight",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "pomegranate alternaria",
+      "pomegranate anthracnose",
+      "apple ring rot"
+    ],
+    "similar_chinese_classes": [
+      "石榴交链孢菌",
+      "石榴炭疽病",
+      "苹果轮纹病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04081_Pomegranate_Bacterial_Blight_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04082": {
+    "canonical_class_code": "N04080",
+    "english_name": "pomegranate anthracnose",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "pomegranate bacterial blight",
+      "pomegranate alternaria",
+      "apple ring rot"
+    ],
+    "similar_chinese_classes": [
+      "石榴细菌性斑点病",
+      "石榴交链孢菌",
+      "苹果轮纹病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04082_Pomegranate_Cercospora_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04083": {
+    "canonical_class_code": "N04083",
+    "english_name": "potato bacterial ring rot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apple fruit cracking",
+      "apple ring rot",
+      "grape black rot"
+    ],
+    "similar_chinese_classes": [
+      "苹果裂果",
+      "苹果轮纹病",
+      "葡萄黑腐病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04083_Potato_Bacterial_Ring_Rot_001.jpg",
+      "agri_disease_pest_wiki_N04083_Potato_Bacterial_Ring_Rot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04084": {
+    "canonical_class_code": "N04084",
+    "english_name": "potato blackleg",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato fusarium root rot",
+      "potato black scurf"
+    ],
+    "similar_chinese_classes": [
+      "番茄根腐病",
+      "马铃薯黑痣病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04084_Potato_Blackleg_001.jpg",
+      "agri_disease_pest_wiki_N04084_Potato_Blackleg_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04085": {
+    "canonical_class_code": "N04085",
+    "english_name": "potato black scurf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "potato silver scurf",
+      "potato bacterial ring rot",
+      "tomato early blight"
+    ],
+    "similar_chinese_classes": [
+      "马铃薯银痂病",
+      "马铃薯环腐病",
+      "番茄早疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04085_Potato_Black_Scurf_001.jpg",
+      "agri_disease_pest_wiki_N04085_Potato_Black_Scurf_002.jpg",
+      "agri_disease_pest_wiki_N04085_Potato_Black_Scurf_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04086": {
+    "canonical_class_code": "N04086",
+    "english_name": "potato early blight",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato early blight",
+      "potato late blight"
+    ],
+    "similar_chinese_classes": [
+      "番茄早疫病",
+      "马铃薯晚疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04086_Potato_Early_blight_001.jpg",
+      "agri_disease_pest_wiki_N04086_Potato_Early_blight_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04087": {
+    "canonical_class_code": "N04087",
+    "english_name": "potato late blight",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "bell pepper bacterial spot",
+      "healthy potato leaf",
+      "tomato early blight"
+    ],
+    "similar_chinese_classes": [
+      "甜椒细菌性斑点病",
+      "马铃薯健康叶片",
+      "番茄早疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04087_Potato_Late_blight_001.jpg",
+      "agri_disease_pest_wiki_N04087_Potato_Late_blight_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04088": {
+    "canonical_class_code": "N04088",
+    "english_name": "healthy potato leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "potato late blight",
+      "cherry normal leaf",
+      "potato silver scurf"
+    ],
+    "similar_chinese_classes": [
+      "马铃薯晚疫病",
+      "樱桃健康叶片",
+      "马铃薯银痂病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04088_Potato_Leaf_healthy_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04089": {
+    "canonical_class_code": "N04089",
+    "english_name": "potato silver scurf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "potato late blight",
+      "healthy potato leaf"
+    ],
+    "similar_chinese_classes": [
+      "马铃薯晚疫病",
+      "马铃薯健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04089_Potato_Silver_Scurf_001.jpg",
+      "agri_disease_pest_wiki_N04089_Potato_Silver_Scurf_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04090": {
+    "canonical_class_code": "N04090",
+    "english_name": "raspberry leaf healthy",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "healthy strawberry leaf",
+      "grape leaf healthy",
+      "cherry normal leaf"
+    ],
+    "similar_chinese_classes": [
+      "草莓健康叶片",
+      "葡萄健康叶片",
+      "樱桃健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04090_Raspberry_Leaf_healthy_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04091": {
+    "canonical_class_code": "N04091",
+    "english_name": "rice blast (magnaporthe oryzae)",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "rice panicle blight (fusarium spp )",
+      "rice sheath blight (rhizoctonia solani)",
+      "wheat glume blotch parastagonospora nodorum"
+    ],
+    "similar_chinese_classes": [
+      "水稻穗腐病",
+      "水稻纹枯病",
+      "小麦叶枯病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04091_Rice_Blast_Magnaporthe_oryzae_001.jpg",
+      "agri_disease_pest_wiki_N04091_Rice_Blast_Magnaporthe_oryzae_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04092": {
+    "canonical_class_code": "N04092",
+    "english_name": "rice brown spot bipolaris oryzae",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "rice sheath blight (rhizoctonia solani)",
+      "rice blast (magnaporthe oryzae)",
+      "rice panicle blight (fusarium spp )"
+    ],
+    "similar_chinese_classes": [
+      "水稻纹枯病",
+      "水稻稻瘟病",
+      "水稻穗腐病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04092_Rice_Brown_Spot_Bipolaris_oryzae_001.jpg",
+      "agri_disease_pest_wiki_N04092_Rice_Brown_Spot_Bipolaris_oryzae_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04093": {
+    "canonical_class_code": "N04093",
+    "english_name": "rice false smut ustilaginoidea virens",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "rice brown spot bipolaris oryzae",
+      "corn common smut ustilago maydis",
+      "rice sheath blight (rhizoctonia solani)"
+    ],
+    "similar_chinese_classes": [
+      "水稻胡麻斑病",
+      "玉米瘤黑粉病",
+      "水稻纹枯病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04093_Rice_False_Smut_Ustilaginoidea_virens_001.jpg",
+      "agri_disease_pest_wiki_N04093_Rice_False_Smut_Ustilaginoidea_virens_002.jpg",
+      "agri_disease_pest_wiki_N04093_Rice_False_Smut_Ustilaginoidea_virens_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04094": {
+    "canonical_class_code": "N04094",
+    "english_name": "rice panicle blight (fusarium spp )",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "rice sheath blight (rhizoctonia solani)",
+      "rice brown spot bipolaris oryzae",
+      "rice blast (magnaporthe oryzae)"
+    ],
+    "similar_chinese_classes": [
+      "水稻纹枯病",
+      "水稻胡麻斑病",
+      "水稻稻瘟病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04094_Rice_Panicle_Blight_Fusarium_spp_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04095": {
+    "canonical_class_code": "N04095",
+    "english_name": "rice sheath blight (rhizoctonia solani)",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "rice panicle blight (fusarium spp )",
+      "rice blast (magnaporthe oryzae)",
+      "wheat glume blotch parastagonospora nodorum"
+    ],
+    "similar_chinese_classes": [
+      "水稻穗腐病",
+      "水稻稻瘟病",
+      "小麦叶枯病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04095_Rice_Sheath_Blight_Rhizoctonia_solani_001.jpg",
+      "agri_disease_pest_wiki_N04095_Rice_Sheath_Blight_Rhizoctonia_solani_002.jpg",
+      "agri_disease_pest_wiki_N04095_Rice_Sheath_Blight_Rhizoctonia_solani_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04096": {
+    "canonical_class_code": "N04096",
+    "english_name": "squash powdery mildew",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "potato early blight",
+      "tomato late blight",
+      "tomato mosaic virus disease"
+    ],
+    "similar_chinese_classes": [
+      "马铃薯早疫病",
+      "番茄晚疫病",
+      "番茄花叶病毒病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04096_Squash_Powdery_mildew_001.jpg",
+      "agri_disease_pest_wiki_N04096_Squash_Powdery_mildew_002.jpg",
+      "agri_disease_pest_wiki_N04096_Squash_Powdery_mildew_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04097": {
+    "canonical_class_code": "N04097",
+    "english_name": "strawberry fruit cracking",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "strawberry anthracnose fruit rot",
+      "strawberry gray mold",
+      "strawberry leaf spot"
+    ],
+    "similar_chinese_classes": [
+      "草莓炭疽病果腐病",
+      "草莓灰霉病",
+      "草莓叶斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04097_Strawberry_Fruit_Cracking_001.jpg",
+      "agri_disease_pest_wiki_N04097_Strawberry_Fruit_Cracking_002.jpg",
+      "agri_disease_pest_wiki_N04097_Strawberry_Fruit_Cracking_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04098": {
+    "canonical_class_code": "N04098",
+    "english_name": "strawberry anthracnose fruit rot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "strawberry fruit cracking",
+      "strawberry gray mold",
+      "strawberry powdery mildew fruit"
+    ],
+    "similar_chinese_classes": [
+      "草莓裂果病",
+      "草莓灰霉病",
+      "草莓白粉病果实"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04098_Strawberry_Anthracnose_Fruit_Rot_001.jpg",
+      "agri_disease_pest_wiki_N04098_Strawberry_Anthracnose_Fruit_Rot_002.jpg",
+      "agri_disease_pest_wiki_N04098_Strawberry_Anthracnose_Fruit_Rot_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04099": {
+    "canonical_class_code": "N04099",
+    "english_name": "strawberry blossom blight",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "strawberry powdery mildew fruit",
+      "strawberry anthracnose fruit rot",
+      "strawberry powdery mildew leaf"
+    ],
+    "similar_chinese_classes": [
+      "草莓白粉病果实",
+      "草莓炭疽病果腐病",
+      "草莓白粉病叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04099_Strawberry_Blossom_Blight_001.jpg",
+      "agri_disease_pest_wiki_N04099_Strawberry_Blossom_Blight_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04100": {
+    "canonical_class_code": "N04100",
+    "english_name": "strawberry fusarium wilt",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato pseudomonas syringae pv tomato",
+      "tomato bacterial wilt",
+      "wheat take-all"
+    ],
+    "similar_chinese_classes": [
+      "番茄细菌性斑点病",
+      "番茄青枯病",
+      "小麦全蚀病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04100_Strawberry_Fusarium_Wilt_001.jpg",
+      "agri_disease_pest_wiki_N04100_Strawberry_Fusarium_Wilt_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04101": {
+    "canonical_class_code": "N04101",
+    "english_name": "strawberry gray mold",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "strawberry fruit cracking",
+      "strawberry anthracnose fruit rot",
+      "grape anthracnose"
+    ],
+    "similar_chinese_classes": [
+      "草莓裂果病",
+      "草莓炭疽病果腐病",
+      "葡萄炭疽病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04101_Strawberry_Gray_Mold_001.jpg",
+      "agri_disease_pest_wiki_N04101_Strawberry_Gray_Mold_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04102": {
+    "canonical_class_code": "N04102",
+    "english_name": "healthy strawberry leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "grape leaf healthy",
+      "raspberry leaf healthy",
+      "fig normal leaf"
+    ],
+    "similar_chinese_classes": [
+      "葡萄健康叶片",
+      "树莓健康叶片",
+      "无花果健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04102_Strawberry_Leaf_healthy_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04103": {
+    "canonical_class_code": "N04103",
+    "english_name": "strawberry leaf scorch",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "strawberry leaf spot",
+      "tomato early blight",
+      "healthy strawberry leaf"
+    ],
+    "similar_chinese_classes": [
+      "草莓叶斑病",
+      "番茄早疫病",
+      "草莓健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04103_Strawberry_Leaf_scorch_001.jpg",
+      "agri_disease_pest_wiki_N04103_Strawberry_Leaf_scorch_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04104": {
+    "canonical_class_code": "N04104",
+    "english_name": "strawberry leaf spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "strawberry leaf scorch",
+      "tomato early blight",
+      "pepper leaf spot"
+    ],
+    "similar_chinese_classes": [
+      "草莓叶焦病",
+      "番茄早疫病",
+      "辣椒叶斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04104_Strawberry_Leaf_Spot_001.jpg",
+      "agri_disease_pest_wiki_N04104_Strawberry_Leaf_Spot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04105": {
+    "canonical_class_code": "N04105",
+    "english_name": "strawberry powdery mildew fruit",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "strawberry anthracnose fruit rot",
+      "strawberry fruit cracking",
+      "strawberry blossom blight"
+    ],
+    "similar_chinese_classes": [
+      "草莓炭疽病果腐病",
+      "草莓裂果病",
+      "草莓花枯病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04105_Strawberry_Powdery_Mildew_Fruit_001.jpg",
+      "agri_disease_pest_wiki_N04105_Strawberry_Powdery_Mildew_Fruit_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04106": {
+    "canonical_class_code": "N04106",
+    "english_name": "strawberry powdery mildew leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "strawberry leaf scorch",
+      "strawberry leaf spot",
+      "squash powdery mildew"
+    ],
+    "similar_chinese_classes": [
+      "草莓叶焦病",
+      "草莓叶斑病",
+      "南瓜白粉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04106_Strawberry_Powdery_Mildew_Leaf_001.jpg",
+      "agri_disease_pest_wiki_N04106_Strawberry_Powdery_Mildew_Leaf_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04107": {
+    "canonical_class_code": "N04107",
+    "english_name": "sunflower downy mildew",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "sunflower leaf scars",
+      "sunflower healthy leaf",
+      "grape downy mildew leaf"
+    ],
+    "similar_chinese_classes": [
+      "向日葵叶痕病",
+      "向日葵健康叶片",
+      "葡萄霜霉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04107_Sunflower_Downy_mildew_001.jpg",
+      "agri_disease_pest_wiki_N04107_Sunflower_Downy_mildew_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04108": {
+    "canonical_class_code": "N04108",
+    "english_name": "sunflower healthy leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "sunflower downy mildew",
+      "walnut normal leaf",
+      "sunflower gray mold"
+    ],
+    "similar_chinese_classes": [
+      "向日葵霜霉病",
+      "核桃健康叶片",
+      "向日葵灰霉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04108_Sunflower_Fresh_Leaf_001.jpg",
+      "agri_disease_pest_wiki_N04108_Sunflower_Fresh_Leaf_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04109": {
+    "canonical_class_code": "N04109",
+    "english_name": "sunflower gray mold",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "sunflower healthy leaf",
+      "sunflower downy mildew",
+      "wheat fusarium head blight (fusarium graminearum)"
+    ],
+    "similar_chinese_classes": [
+      "向日葵健康叶片",
+      "向日葵霜霉病",
+      "小麦赤霉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04109_Sunflower_Gray_mold_001.jpg",
+      "agri_disease_pest_wiki_N04109_Sunflower_Gray_mold_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04110": {
+    "canonical_class_code": "N04110",
+    "english_name": "sunflower leaf scars",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "sunflower downy mildew",
+      "tomato early blight",
+      "bean rust"
+    ],
+    "similar_chinese_classes": [
+      "向日葵霜霉病",
+      "番茄早疫病",
+      "豆子锈病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04110_Sunflower_Leaf_scars_001.jpg",
+      "agri_disease_pest_wiki_N04110_Sunflower_Leaf_scars_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04111": {
+    "canonical_class_code": "N04111",
+    "english_name": "tomato early blight",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato blight",
+      "tomato late blight",
+      "potato black scurf"
+    ],
+    "similar_chinese_classes": [
+      "番茄枯叶病",
+      "番茄晚疫病",
+      "马铃薯黑痣病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04111_Tomato_Alternaria_solani_001.jpg",
+      "agri_disease_pest_wiki_N04111_Tomato_Alternaria_solani_002.jpg",
+      "agri_disease_pest_wiki_N04111_Tomato_Alternaria_solani_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04112": {
+    "canonical_class_code": "N04112",
+    "english_name": "tomato bacterial spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato target spot",
+      "tomato septoria leaf spot",
+      "tomato leaf healthy"
+    ],
+    "similar_chinese_classes": [
+      "番茄靶斑病",
+      "番茄斑枯病",
+      "番茄健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04112_Tomato_Bacterial_spot_001.jpg",
+      "agri_disease_pest_wiki_N04112_Tomato_Bacterial_spot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04113": {
+    "canonical_class_code": "N04113",
+    "english_name": "tomato blight",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato early blight",
+      "tomato late blight"
+    ],
+    "similar_chinese_classes": [
+      "番茄早疫病",
+      "番茄晚疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04113_Tomato_Blight_001.jpg",
+      "agri_disease_pest_wiki_N04113_Tomato_Blight_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04114": {
+    "canonical_class_code": "N04114",
+    "english_name": "tomato gray mold",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato early blight",
+      "tomato leaf mold",
+      "tomato late blight"
+    ],
+    "similar_chinese_classes": [
+      "番茄早疫病",
+      "番茄叶霉病",
+      "番茄晚疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04114_Tomato_Botrytis_cinerea_001.jpg",
+      "agri_disease_pest_wiki_N04114_Tomato_Botrytis_cinerea_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04115": {
+    "canonical_class_code": "N04115",
+    "english_name": "tomato anthracnose",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato late blight",
+      "tomato pseudomonas syringae pv tomato"
+    ],
+    "similar_chinese_classes": [
+      "番茄晚疫病",
+      "番茄细菌性斑点病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04115_Tomato_Colletotrichum_spp_001.jpg",
+      "agri_disease_pest_wiki_N04115_Tomato_Colletotrichum_spp_002.jpg",
+      "agri_disease_pest_wiki_N04115_Tomato_Colletotrichum_spp_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04116": {
+    "canonical_class_code": "N04111",
+    "english_name": "tomato early blight",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato blight",
+      "tomato late blight",
+      "potato black scurf"
+    ],
+    "similar_chinese_classes": [
+      "番茄枯叶病",
+      "番茄晚疫病",
+      "马铃薯黑痣病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04116_Tomato_Early_blight_001.jpg",
+      "agri_disease_pest_wiki_N04116_Tomato_Early_blight_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04117": {
+    "canonical_class_code": "N04117",
+    "english_name": "tomato fusarium root rot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn root rot",
+      "tomato bacterial wilt",
+      "potato blackleg"
+    ],
+    "similar_chinese_classes": [
+      "玉米根腐病",
+      "番茄青枯病",
+      "马铃薯黑胫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04117_Tomato_Fusarium_spp_001.jpg",
+      "agri_disease_pest_wiki_N04117_Tomato_Fusarium_spp_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04118": {
+    "canonical_class_code": "N04118",
+    "english_name": "tomato late blight",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato anthracnose",
+      "tomato pseudomonas syringae pv tomato",
+      "tomato gray mold"
+    ],
+    "similar_chinese_classes": [
+      "番茄炭疽病",
+      "番茄细菌性斑点病",
+      "番茄灰霉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04118_Tomato_Late_blight_001.jpg",
+      "agri_disease_pest_wiki_N04118_Tomato_Late_blight_002.jpg",
+      "agri_disease_pest_wiki_N04118_Tomato_Late_blight_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04119": {
+    "canonical_class_code": "N04119",
+    "english_name": "tomato leaf healthy",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato target spot",
+      "tomato bacterial spot",
+      "tomato late blight"
+    ],
+    "similar_chinese_classes": [
+      "番茄靶斑病",
+      "番茄斑点病",
+      "番茄晚疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04119_Tomato_Leaf_Healthy_001.jpg",
+      "agri_disease_pest_wiki_N04119_Tomato_Leaf_Healthy_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04120": {
+    "canonical_class_code": "N04120",
+    "english_name": "tomato leaf mold",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato early blight",
+      "tomato late blight",
+      "tomato oidium neolycopersici"
+    ],
+    "similar_chinese_classes": [
+      "番茄早疫病",
+      "番茄晚疫病",
+      "番茄白粉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04120_Tomato_Leaf_Mold_001.jpg",
+      "agri_disease_pest_wiki_N04120_Tomato_Leaf_Mold_002.jpg",
+      "agri_disease_pest_wiki_N04120_Tomato_Leaf_Mold_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04121": {
+    "canonical_class_code": "N04121",
+    "english_name": "tomato oidium neolycopersici",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato leaf mold",
+      "tomato early blight",
+      "tomato late blight"
+    ],
+    "similar_chinese_classes": [
+      "番茄叶霉病",
+      "番茄早疫病",
+      "番茄晚疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04121_Tomato_Oidium_neolycopersici_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04122": {
+    "canonical_class_code": "N04122",
+    "english_name": "tomato pseudomonas syringae pv tomato",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato anthracnose",
+      "citrus anthracnose"
+    ],
+    "similar_chinese_classes": [
+      "番茄炭疽病",
+      "柑橘炭疽病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04122_Tomato_Pseudomonas_syringae_pv_tomato_001.jpg",
+      "agri_disease_pest_wiki_N04122_Tomato_Pseudomonas_syringae_pv_tomato_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04123": {
+    "canonical_class_code": "N04123",
+    "english_name": "tomato bacterial wilt",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato early blight",
+      "tomato leaf mold"
+    ],
+    "similar_chinese_classes": [
+      "番茄早疫病",
+      "番茄叶霉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04123_Tomato_Ralstonia_solanacearum_001.jpg",
+      "agri_disease_pest_wiki_N04123_Tomato_Ralstonia_solanacearum_002.jpg",
+      "agri_disease_pest_wiki_N04123_Tomato_Ralstonia_solanacearum_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04124": {
+    "canonical_class_code": "N04124",
+    "english_name": "tomato septoria leaf spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato late blight",
+      "tomato bacterial spot",
+      "tomato target spot"
+    ],
+    "similar_chinese_classes": [
+      "番茄晚疫病",
+      "番茄斑点病",
+      "番茄靶斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04124_Tomato_Septoria_leaf_spot_001.jpg",
+      "agri_disease_pest_wiki_N04124_Tomato_Septoria_leaf_spot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04125": {
+    "canonical_class_code": "N04125",
+    "english_name": "tomato two-spotted spider mite infestation",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato bacterial spot",
+      "tomato target spot",
+      "tomato leaf healthy"
+    ],
+    "similar_chinese_classes": [
+      "番茄斑点病",
+      "番茄靶斑病",
+      "番茄健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04125_Tomato_Spider_mites_Two_001.jpg",
+      "agri_disease_pest_wiki_N04125_Tomato_Spider_mites_Two_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04126": {
+    "canonical_class_code": "N04126",
+    "english_name": "tomato target spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato bacterial spot",
+      "tomato leaf healthy",
+      "tomato early blight"
+    ],
+    "similar_chinese_classes": [
+      "番茄斑点病",
+      "番茄健康叶片",
+      "番茄早疫病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04126_Tomato_Target_Spot_001.jpg",
+      "agri_disease_pest_wiki_N04126_Tomato_Target_Spot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04127": {
+    "canonical_class_code": "N04127",
+    "english_name": "tomato mosaic virus disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato late blight",
+      "tomato leaf mold",
+      "tomato bacterial spot"
+    ],
+    "similar_chinese_classes": [
+      "番茄晚疫病",
+      "番茄叶霉病",
+      "番茄斑点病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04127_Tomato_Tomato_mosaic_virus_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04128": {
+    "canonical_class_code": "N04128",
+    "english_name": "tomato yellow leaf curl disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tomato late blight",
+      "tomato mosaic virus disease",
+      "tomato leaf healthy"
+    ],
+    "similar_chinese_classes": [
+      "番茄晚疫病",
+      "番茄花叶病毒病",
+      "番茄健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04128_Tomato_Yellow_Leaf_Curl_Virus_001.jpg",
+      "agri_disease_pest_wiki_N04128_Tomato_Yellow_Leaf_Curl_Virus_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04129": {
+    "canonical_class_code": "N04129",
+    "english_name": "walnut anthracnose",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "walnut red rust",
+      "walnut brown spot"
+    ],
+    "similar_chinese_classes": [
+      "核桃斑点病",
+      "核桃褐斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04129_Walnut_anthracnose_001.jpg",
+      "agri_disease_pest_wiki_N04129_Walnut_anthracnose_002.jpg",
+      "agri_disease_pest_wiki_N04129_Walnut_anthracnose_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04130": {
+    "canonical_class_code": "N04130",
+    "english_name": "walnut leaf anthracnose",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "walnut anthracnose",
+      "walnut brown spot"
+    ],
+    "similar_chinese_classes": [
+      "核桃炭疽病",
+      "核桃褐斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04130_Walnut_Anthracnose_leaf_disease_001.jpg",
+      "agri_disease_pest_wiki_N04130_Walnut_Anthracnose_leaf_disease_002.jpg",
+      "v11_N04130_ee76bcccf777c2925fd0.png",
+      "v11_N04130_376f375fc63a48b150f7.png",
+      "v11_N04130_ebe3ff6f8116d5d13cfb.png",
+      "v11_N04130_22f222497c4216cc04ea.png",
+      "v11_N04130_f6a23f39af61f5935237.png"
+    ]
+  },
+  "agri_disease_pest_wiki::N04131": {
+    "canonical_class_code": "N04131",
+    "english_name": "walnut blotch leaf disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "apricot blight leaf disease",
+      "walnut red rust",
+      "walnut normal leaf"
+    ],
+    "similar_chinese_classes": [
+      "杏叶枯病",
+      "核桃斑点病",
+      "核桃健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04131_Walnut_Blotch_leaf_disease_001.jpg",
+      "agri_disease_pest_wiki_N04131_Walnut_Blotch_leaf_disease_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04132": {
+    "canonical_class_code": "N04132",
+    "english_name": "walnut brown spot",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "walnut red rust",
+      "cherry brown spot",
+      "walnut anthracnose"
+    ],
+    "similar_chinese_classes": [
+      "核桃斑点病",
+      "樱桃褐斑病",
+      "核桃炭疽病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04132_Walnut_brown_spot_001.jpg",
+      "agri_disease_pest_wiki_N04132_Walnut_brown_spot_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04133": {
+    "canonical_class_code": "N04133",
+    "english_name": "walnut gumosis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "carambola stem borer disease",
+      "walnut red rust"
+    ],
+    "similar_chinese_classes": [
+      "杨桃螟虫病",
+      "核桃斑点病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04133_Walnut_gumosis_001.jpg",
+      "agri_disease_pest_wiki_N04133_Walnut_gumosis_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04134": {
+    "canonical_class_code": "N04134",
+    "english_name": "walnut normal leaf",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "walnut brown spot",
+      "walnut red rust",
+      "walnut blotch leaf disease"
+    ],
+    "similar_chinese_classes": [
+      "核桃褐斑病",
+      "核桃斑点病",
+      "核桃黑斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04134_Walnut_Normal_leaf_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04135": {
+    "canonical_class_code": "N04135",
+    "english_name": "walnut red rust",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "walnut brown spot",
+      "fig rust leaf",
+      "walnut mosaic"
+    ],
+    "similar_chinese_classes": [
+      "核桃褐斑病",
+      "无花果锈病",
+      "核桃花叶病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04135_Walnut_red_rust_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04136": {
+    "canonical_class_code": "N04136",
+    "english_name": "walnut shot hole",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "bean shot hole",
+      "walnut normal leaf"
+    ],
+    "similar_chinese_classes": [
+      "豆子虫洞",
+      "核桃健康叶片"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04136_Walnut_Shot_hole_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04137": {
+    "canonical_class_code": "N04137",
+    "english_name": "walnut mosaic",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "walnut red rust",
+      "walnut brown spot"
+    ],
+    "similar_chinese_classes": [
+      "核桃斑点病",
+      "核桃褐斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04137_Walnut_mosaic_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04138": {
+    "canonical_class_code": "N04138",
+    "english_name": "wheat take-all",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "wheat fusarium head blight (fusarium graminearum)",
+      "corn sheath blight rhizoctonia solani",
+      "corn common smut ustilago maydis"
+    ],
+    "similar_chinese_classes": [
+      "小麦赤霉病",
+      "玉米纹枯病",
+      "玉米瘤黑粉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04138_Wheat_all_Gaeumannomyces_graminis_001.jpg",
+      "agri_disease_pest_wiki_N04138_Wheat_all_Gaeumannomyces_graminis_002.jpg",
+      "agri_disease_pest_wiki_N04138_Wheat_all_Gaeumannomyces_graminis_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04139": {
+    "canonical_class_code": "N04139",
+    "english_name": "wheat bacterial black chaff xanthomonas translucens",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "wheat fusarium head blight (fusarium graminearum)",
+      "wheat glume blotch parastagonospora nodorum",
+      "rice sheath blight (rhizoctonia solani)"
+    ],
+    "similar_chinese_classes": [
+      "小麦赤霉病",
+      "小麦叶枯病",
+      "水稻纹枯病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04139_Wheat_Bacterial_Black_Chaff_Xanthomonas_translucens_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04140": {
+    "canonical_class_code": "N04140",
+    "english_name": "wheat fusarium head blight (fusarium graminearum)",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "wheat bacterial black chaff xanthomonas translucens",
+      "wheat glume blotch parastagonospora nodorum",
+      "wheat stem rust (puccinia graminis)"
+    ],
+    "similar_chinese_classes": [
+      "小麦细菌性黑颖病",
+      "小麦叶枯病",
+      "小麦秆锈病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04140_Wheat_Fusarium_Head_Blight_Fusarium_graminearum_001.jpg",
+      "agri_disease_pest_wiki_N04140_Wheat_Fusarium_Head_Blight_Fusarium_graminearum_002.jpg",
+      "agri_disease_pest_wiki_N04140_Wheat_Fusarium_Head_Blight_Fusarium_graminearum_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04141": {
+    "canonical_class_code": "N04141",
+    "english_name": "wheat glume blotch parastagonospora nodorum",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "southern corn leaf blight (cochliobolus heterostrophus)",
+      "rice blast (magnaporthe oryzae)",
+      "rice sheath blight (rhizoctonia solani)"
+    ],
+    "similar_chinese_classes": [
+      "玉米小斑病",
+      "水稻稻瘟病",
+      "水稻纹枯病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04141_Wheat_Glume_Blotch_Parastagonospora_nodorum_001.jpg",
+      "agri_disease_pest_wiki_N04141_Wheat_Glume_Blotch_Parastagonospora_nodorum_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04142": {
+    "canonical_class_code": "N04142",
+    "english_name": "wheat sharp eyespot rhizoctonia cerealis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "wheat glume blotch parastagonospora nodorum",
+      "wheat take-all",
+      "corn rough dwarf disease mrdd"
+    ],
+    "similar_chinese_classes": [
+      "小麦叶枯病",
+      "小麦全蚀病",
+      "玉米粗缩病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04142_Wheat_Sharp_Eyespot_Rhizoctonia_cerealis_001.jpg",
+      "agri_disease_pest_wiki_N04142_Wheat_Sharp_Eyespot_Rhizoctonia_cerealis_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04143": {
+    "canonical_class_code": "N04143",
+    "english_name": "wheat stem rust (puccinia graminis)",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn sheath blight rhizoctonia solani",
+      "wheat yellow mosaic virus disease",
+      "wheat fusarium head blight (fusarium graminearum)"
+    ],
+    "similar_chinese_classes": [
+      "玉米纹枯病",
+      "小麦黄花叶病毒病",
+      "小麦赤霉病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04143_Wheat_Stem_Rust_Puccinia_graminis_001.jpg",
+      "agri_disease_pest_wiki_N04143_Wheat_Stem_Rust_Puccinia_graminis_002.jpg",
+      "agri_disease_pest_wiki_N04143_Wheat_Stem_Rust_Puccinia_graminis_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04144": {
+    "canonical_class_code": "N04144",
+    "english_name": "wheat stripe rust",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn northern leaf blight"
+    ],
+    "similar_chinese_classes": [
+      "玉米叶片大斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04144_Wheat_Stripe_Rust_001.jpg",
+      "agri_disease_pest_wiki_N04144_Wheat_Stripe_Rust_002.jpg",
+      "agri_disease_pest_wiki_N04144_Wheat_Stripe_Rust_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N04145": {
+    "canonical_class_code": "N04145",
+    "english_name": "wheat yellow mosaic virus disease",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "wheat stem rust (puccinia graminis)",
+      "wheat stripe rust",
+      "rice brown spot bipolaris oryzae"
+    ],
+    "similar_chinese_classes": [
+      "小麦秆锈病",
+      "小麦条锈病",
+      "水稻胡麻斑病"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N04145_Wheat_Yellow_Mosaic_Virus_001.jpg",
+      "agri_disease_pest_wiki_N04145_Wheat_Yellow_Mosaic_Virus_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05001": {
+    "canonical_class_code": "N05001",
+    "english_name": "house cricket",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "mecopoda elongata"
+    ],
+    "similar_chinese_classes": [
+      "长腿蚂蚁"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05001_Acheta_domesticus_001.jpg",
+      "agri_disease_pest_wiki_N05001_Acheta_domesticus_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05002": {
+    "canonical_class_code": "N05002",
+    "english_name": "acrida cinerea",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "ruspolia nitidula",
+      "conocephalus fuscus",
+      "tettigonia viridissima"
+    ],
+    "similar_chinese_classes": [
+      "非洲蝗虫",
+      "棕色草蝗",
+      "绿色蝗虫"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05002_Acrida_cinerea_001.jpg",
+      "agri_disease_pest_wiki_N05002_Acrida_cinerea_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05003": {
+    "canonical_class_code": "N05003",
+    "english_name": "agriotes spp",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "solenopsis richteri"
+    ],
+    "similar_chinese_classes": [
+      "黑火蚁"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05003_agriotes_spp_001.jpg",
+      "agri_disease_pest_wiki_N05003_agriotes_spp_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05004": {
+    "canonical_class_code": "N05004",
+    "english_name": "agrotis ypsilon",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "adult spodoptera frugiperda",
+      "helicoverpa armigera adult",
+      "aphis glycines"
+    ],
+    "similar_chinese_classes": [
+      "草地贪夜蛾成虫",
+      "棉铃虫成虫",
+      "大豆蚜"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05004_agrotis_ypsilon_001.jpg",
+      "agri_disease_pest_wiki_N05004_agrotis_ypsilon_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05005": {
+    "canonical_class_code": "N05005",
+    "english_name": "anoplophora chinensis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "mecopoda elongata"
+    ],
+    "similar_chinese_classes": [
+      "长腿蚂蚁"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05005_anoplophora_chinensis_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05006": {
+    "canonical_class_code": "N05006",
+    "english_name": "aphis glycines",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "rhopalosiphum maidis",
+      "jute aphid",
+      "agrotis ypsilon"
+    ],
+    "similar_chinese_classes": [
+      "玉米蚜",
+      "黄麻蚜虫",
+      "地老虎"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05006_aphis_glycines_001.jpg",
+      "agri_disease_pest_wiki_N05006_aphis_glycines_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05007": {
+    "canonical_class_code": "N05007",
+    "english_name": "aphis gossypii",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "phenacoccus solenopsis",
+      "tetranychus urticae",
+      "rhopalosiphum maidis"
+    ],
+    "similar_chinese_classes": [
+      "棉蚧",
+      "二斑叶螨",
+      "玉米蚜"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05007_aphis_gossypii_001.jpg",
+      "agri_disease_pest_wiki_N05007_aphis_gossypii_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05008": {
+    "canonical_class_code": "N05008",
+    "english_name": "bactrocera dorsalis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "scirpophaga incertulas",
+      "haematopota pluvialis"
+    ],
+    "similar_chinese_classes": [
+      "黄螟",
+      "雨虻"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05008_bactrocera_dorsalis_001.jpg",
+      "agri_disease_pest_wiki_N05008_bactrocera_dorsalis_002.jpg",
+      "v13_N05008_9d3e06a098b5d74d9b22.jpg",
+      "v13_N05008_f407b65aab981e40a8b2.jpg",
+      "v13_N05008_77a905fa173d1888a2b0.jpg",
+      "v13_N05008_d39482658e6397f849c4.jpg",
+      "v13_N05008_70fcaf4866b2ae1d675e.jpg",
+      "v13_N05008_aec24955207315b3a1b0.jpg",
+      "v13_N05008_4d08463ffa0df4d49b7a.jpg",
+      "v13_N05008_7cec4e28ed48d38291e4.jpg",
+      "v13_N05008_2b38aa4e0b48864da958.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05009": {
+    "canonical_class_code": "N05009",
+    "english_name": "brevicoryne brassicae",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tetranychus urticae",
+      "ceroplastes rubens",
+      "rhopalosiphum maidis"
+    ],
+    "similar_chinese_classes": [
+      "二斑叶螨",
+      "红蜡蚧",
+      "玉米蚜"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05009_brevicoryne_brassicae_001.jpg",
+      "agri_disease_pest_wiki_N05009_brevicoryne_brassicae_002.jpg",
+      "v13_N05009_1f4a78d2328f27b51f56.jpg",
+      "v13_N05009_9c66f056903ac28a4bf8.jpg",
+      "v13_N05009_ee21d1d013706aa48b10.jpg",
+      "v13_N05009_cecefb732cfbf273e45e.jpg",
+      "v13_N05009_5f2682861bf5fd5f0231.jpg",
+      "v13_N05009_6b53a50dd02f37cd2b85.jpg",
+      "v13_N05009_79c08db677e6c86edd9b.jpg",
+      "v13_N05009_da8f4b63c9e7c75b8f6f.jpg",
+      "v13_N05009_b2b9454853a62f7ce844.jpg",
+      "v13_N05009_03544359000399db5dad.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05010": {
+    "canonical_class_code": "N05010",
+    "english_name": "caterpillar",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "aphis glycines",
+      "spodoptera frugiperda larva"
+    ],
+    "similar_chinese_classes": [
+      "大豆蚜",
+      "草地贪夜蛾幼虫"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05010_catterpillar_001.jpg",
+      "agri_disease_pest_wiki_N05010_catterpillar_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05011": {
+    "canonical_class_code": "N05011",
+    "english_name": "ceratitis capitata",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "sogatella furcifera",
+      "hydrellia griseola",
+      "frankliniella occidentalis"
+    ],
+    "similar_chinese_classes": [
+      "白背飞虱",
+      "稻潜叶蝇",
+      "西花蓟马"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05011_ceratitis_capitata_001.jpg",
+      "agri_disease_pest_wiki_N05011_ceratitis_capitata_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05012": {
+    "canonical_class_code": "N05012",
+    "english_name": "ceroplastes rubens",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tetranychus cinnabarinus",
+      "brevicoryne brassicae",
+      "tetranychus urticae"
+    ],
+    "similar_chinese_classes": [
+      "红蜘蛛",
+      "甘蓝蚜",
+      "二斑叶螨"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05012_ceroplastes_rubens_001.jpg",
+      "agri_disease_pest_wiki_N05012_ceroplastes_rubens_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05013": {
+    "canonical_class_code": "N05013",
+    "english_name": "chilo suppressalis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cydia pomonella",
+      "scirpophaga incertulas",
+      "adult spodoptera frugiperda"
+    ],
+    "similar_chinese_classes": [
+      "果实蠹蛾",
+      "黄螟",
+      "草地贪夜蛾成虫"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05013_chilo_suppressalis_001.jpg",
+      "agri_disease_pest_wiki_N05013_chilo_suppressalis_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05014": {
+    "canonical_class_code": "N05014",
+    "english_name": "cicadella viridis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "nephotettix cincticeps",
+      "sogatella furcifera"
+    ],
+    "similar_chinese_classes": [
+      "绿飞虱",
+      "白背飞虱"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05014_cicadella_viridis_001.jpg",
+      "agri_disease_pest_wiki_N05014_cicadella_viridis_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05015": {
+    "canonical_class_code": "N05015",
+    "english_name": "cockroach",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "house cricket"
+    ],
+    "similar_chinese_classes": [
+      "家蟋蟀"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05015_cockroach_001.jpg",
+      "agri_disease_pest_wiki_N05015_cockroach_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05016": {
+    "canonical_class_code": "N05016",
+    "english_name": "conocephalus fuscus",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "empoasca fabae",
+      "nephotettix cincticeps",
+      "myzus persicae"
+    ],
+    "similar_chinese_classes": [
+      "甘薯叶蝉",
+      "绿飞虱",
+      "桃蚜"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05016_Conocephalus_fuscus_001.jpg",
+      "agri_disease_pest_wiki_N05016_Conocephalus_fuscus_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05017": {
+    "canonical_class_code": "N05017",
+    "english_name": "corn earworms",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cydia pomonella larva",
+      "spodoptera frugiperda larva",
+      "scarabaeid grub"
+    ],
+    "similar_chinese_classes": [
+      "果实蠹蛾幼虫",
+      "草地贪夜蛾幼虫",
+      "蛴螬"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05017_Corn_Earworms_001.jpg",
+      "agri_disease_pest_wiki_N05017_Corn_Earworms_002.jpg",
+      "v11_N05017_6fbe56f74218ec45c1b9.png",
+      "v11_N05017_93153d9622bee0af7aae.png",
+      "v11_N05017_9c5d5d9c78c93831d1b1.png",
+      "v11_N05017_778b1ee8d6783150acf3.png",
+      "v11_N05017_e18ca0e46293b5f204d7.png",
+      "v13_N05017_711ba3adbd5e6cf20661.jpg",
+      "v13_N05017_c8031eb6f35a0bdc708f.jpg",
+      "v13_N05017_86d411aa10a66130336c.jpg",
+      "v13_N05017_1080d3ac67027b90620c.jpg",
+      "v13_N05017_6ef23c2c8d9a24c58b3f.jpg",
+      "v13_N05017_4bab93aaaaf5f09d99c7.jpg",
+      "v13_N05017_c54dc5f4fd5b818280c6.jpg",
+      "v13_N05017_8b20239b0e74b9d73668.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05018": {
+    "canonical_class_code": "N05018",
+    "english_name": "cosmopolites sordidus",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "otiorhynchus ovatus"
+    ],
+    "similar_chinese_classes": [
+      "苹果根象甲"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05018_cosmopolites_sordidus_001.jpg",
+      "agri_disease_pest_wiki_N05018_cosmopolites_sordidus_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05019": {
+    "canonical_class_code": "N05019",
+    "english_name": "cydia pomonella",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "adult spodoptera frugiperda",
+      "chilo suppressalis",
+      "agrotis ypsilon"
+    ],
+    "similar_chinese_classes": [
+      "草地贪夜蛾成虫",
+      "二化螟",
+      "地老虎"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05019_cydia_pomonella_001.jpg",
+      "agri_disease_pest_wiki_N05019_cydia_pomonella_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05020": {
+    "canonical_class_code": "N05020",
+    "english_name": "cydia pomonella larva",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "spodoptera frugiperda larva",
+      "corn earworms"
+    ],
+    "similar_chinese_classes": [
+      "草地贪夜蛾幼虫",
+      "玉米螟"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05020_cydia_pomonella_001.jpg",
+      "agri_disease_pest_wiki_N05020_cydia_pomonella_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05021": {
+    "canonical_class_code": "N05021",
+    "english_name": "empoasca fabae",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "conocephalus fuscus",
+      "nephotettix cincticeps",
+      "sitobion avenae"
+    ],
+    "similar_chinese_classes": [
+      "棕色草蝗",
+      "绿飞虱",
+      "麦蚜"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05021_empoasca_fabae_001.jpg",
+      "agri_disease_pest_wiki_N05021_empoasca_fabae_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05022": {
+    "canonical_class_code": "N05022",
+    "english_name": "etiella zinckenella",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "scirpophaga incertulas",
+      "mamestra brassicae",
+      "corn earworms"
+    ],
+    "similar_chinese_classes": [
+      "黄螟",
+      "甘蓝夜蛾",
+      "玉米螟"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05022_etiella_zinckenella_001.jpg",
+      "agri_disease_pest_wiki_N05022_etiella_zinckenella_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05023": {
+    "canonical_class_code": "N05023",
+    "english_name": "frankliniella occidentalis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "thrips tabaci",
+      "ceratitis capitata"
+    ],
+    "similar_chinese_classes": [
+      "烟蓟马",
+      "地中海实蝇"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05023_frankliniella_occidentalis_001.jpg",
+      "agri_disease_pest_wiki_N05023_frankliniella_occidentalis_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05024": {
+    "canonical_class_code": "N05024",
+    "english_name": "grapholita molesta",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tetranychus urticae",
+      "cicadella viridis"
+    ],
+    "similar_chinese_classes": [
+      "二斑叶螨",
+      "斑叶蝉"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05024_grapholita_molesta_001.jpg",
+      "agri_disease_pest_wiki_N05024_grapholita_molesta_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05025": {
+    "canonical_class_code": "N05025",
+    "english_name": "gryllotalpa orientalis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cydia pomonella",
+      "nymphalis antiopa"
+    ],
+    "similar_chinese_classes": [
+      "果实蠹蛾",
+      "黑凤蝶"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05025_gryllotalpa_orientalis_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05026": {
+    "canonical_class_code": "N05026",
+    "english_name": "gryllus bimaculatus",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "liriomyza sativae"
+    ],
+    "similar_chinese_classes": [
+      "潜叶蝇"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05026_Gryllus_bimaculatus_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05027": {
+    "canonical_class_code": "N05027",
+    "english_name": "haematopota pluvialis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tipula maxima",
+      "sogatella furcifera"
+    ],
+    "similar_chinese_classes": [
+      "大摇蚊",
+      "白背飞虱"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05027_Haematopota_pluvialis_001.jpg",
+      "agri_disease_pest_wiki_N05027_Haematopota_pluvialis_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05028": {
+    "canonical_class_code": "N05028",
+    "english_name": "hebomoia glaucippe",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "pieris canidia",
+      "scirpophaga incertulas"
+    ],
+    "similar_chinese_classes": [
+      "白菜蛾",
+      "黄螟"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05028_Hebomoia_glaucippe_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05029": {
+    "canonical_class_code": "N05029",
+    "english_name": "helicoverpa armigera larva",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "spodoptera frugiperda larva",
+      "tomato hornworms"
+    ],
+    "similar_chinese_classes": [
+      "草地贪夜蛾幼虫",
+      "番茄夜蛾幼虫"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05029_Helicoverpa_armigera_larva_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05030": {
+    "canonical_class_code": "N05030",
+    "english_name": "helicoverpa armigera adult",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "mamestra brassicae",
+      "agrotis ypsilon",
+      "spodoptera exigua"
+    ],
+    "similar_chinese_classes": [
+      "甘蓝夜蛾",
+      "地老虎",
+      "甜菜夜蛾"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05030_helicoverpa_armigera_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05031": {
+    "canonical_class_code": "N05031",
+    "english_name": "hydrellia griseola",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "ceratitis capitata",
+      "sogatella furcifera",
+      "haematopota pluvialis"
+    ],
+    "similar_chinese_classes": [
+      "地中海实蝇",
+      "白背飞虱",
+      "雨虻"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05031_hydrellia_griseola_001.jpg",
+      "agri_disease_pest_wiki_N05031_hydrellia_griseola_002.jpg",
+      "v16_N05031_97a2d4e9b124997e50a7.png",
+      "v16_N05031_994217fbf795b05a6d8a.png",
+      "v16_N05031_2698a11ef5b4e1664766.png",
+      "v16_N05031_6d421909dbc33ed9794c.png",
+      "v16_N05031_ba77b2dca32de1699ecc.png"
+    ]
+  },
+  "agri_disease_pest_wiki::N05032": {
+    "canonical_class_code": "N05032",
+    "english_name": "icerya purchasi",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "phenacoccus solenopsis",
+      "saccharicoccus sacchari"
+    ],
+    "similar_chinese_classes": [
+      "棉蚧",
+      "甘蔗粉蚧"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05032_icerya_purchasi_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05033": {
+    "canonical_class_code": "N05033",
+    "english_name": "jute aphid",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "myzus persicae",
+      "nilaparvata lugens",
+      "rhopalosiphum maidis"
+    ],
+    "similar_chinese_classes": [
+      "桃蚜",
+      "褐飞虱",
+      "玉米蚜"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05033_Jute_Aphid_001.jpg",
+      "agri_disease_pest_wiki_N05033_Jute_Aphid_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05034": {
+    "canonical_class_code": "N05034",
+    "english_name": "jute red mite",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tetranychus cinnabarinus",
+      "myzus persicae",
+      "tetranychus urticae"
+    ],
+    "similar_chinese_classes": [
+      "红蜘蛛",
+      "桃蚜",
+      "二斑叶螨"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05034_Jute_Red_Mite_001.jpg",
+      "agri_disease_pest_wiki_N05034_Jute_Red_Mite_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05035": {
+    "canonical_class_code": "N05035",
+    "english_name": "liriomyza sativae",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tetranychus cinnabarinus",
+      "ceroplastes rubens",
+      "brevicoryne brassicae"
+    ],
+    "similar_chinese_classes": [
+      "红蜘蛛",
+      "红蜡蚧",
+      "甘蓝蚜"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05035_liriomyza_sativae_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05036": {
+    "canonical_class_code": "N05036",
+    "english_name": "mamestra brassicae",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "helicoverpa armigera adult",
+      "spodoptera exigua"
+    ],
+    "similar_chinese_classes": [
+      "棉铃虫成虫",
+      "甜菜夜蛾"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05036_mamestra_brassicae_001.jpg",
+      "agri_disease_pest_wiki_N05036_mamestra_brassicae_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05037": {
+    "canonical_class_code": "N05022",
+    "english_name": "etiella zinckenella",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "scirpophaga incertulas",
+      "mamestra brassicae",
+      "corn earworms"
+    ],
+    "similar_chinese_classes": [
+      "黄螟",
+      "甘蓝夜蛾",
+      "玉米螟"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05037_maruca_vitrata_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05038": {
+    "canonical_class_code": "N05038",
+    "english_name": "mecopoda elongata",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "house cricket",
+      "anoplophora chinensis"
+    ],
+    "similar_chinese_classes": [
+      "家蟋蟀",
+      "柑橘天牛"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05038_Mecopoda_elongata_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05039": {
+    "canonical_class_code": "N05039",
+    "english_name": "mosquito",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tipula maxima"
+    ],
+    "similar_chinese_classes": [
+      "大摇蚊"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05039_mosquito_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05040": {
+    "canonical_class_code": "N05040",
+    "english_name": "mythimna separata",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "mamestra brassicae",
+      "helicoverpa armigera adult",
+      "grapholita molesta"
+    ],
+    "similar_chinese_classes": [
+      "甘蓝夜蛾",
+      "棉铃虫成虫",
+      "桃小食心虫"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05040_mythimna_separata_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05041": {
+    "canonical_class_code": "N05041",
+    "english_name": "myzus persicae",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "nilaparvata lugens",
+      "jute aphid",
+      "jute red mite"
+    ],
+    "similar_chinese_classes": [
+      "褐飞虱",
+      "黄麻蚜虫",
+      "黄麻红螨"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05041_myzus_persicae_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05042": {
+    "canonical_class_code": "N05042",
+    "english_name": "nephotettix cincticeps",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cicadella viridis"
+    ],
+    "similar_chinese_classes": [
+      "斑叶蝉"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05042_nephotettix_cincticeps_001.jpg",
+      "agri_disease_pest_wiki_N05042_nephotettix_cincticeps_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05043": {
+    "canonical_class_code": "N05043",
+    "english_name": "nilaparvata lugens",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "myzus persicae"
+    ],
+    "similar_chinese_classes": [
+      "桃蚜"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05043_nilaparvata_lugens_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05044": {
+    "canonical_class_code": "N05044",
+    "english_name": "nymphalis antiopa",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "hebomoia glaucippe",
+      "cydia pomonella",
+      "troides helena"
+    ],
+    "similar_chinese_classes": [
+      "蓝幽蝶",
+      "果实蠹蛾",
+      "扁蜂蝶"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05044_Nymphalis_antiopa_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05045": {
+    "canonical_class_code": "N05017",
+    "english_name": "corn earworms",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cydia pomonella larva",
+      "spodoptera frugiperda larva",
+      "scarabaeid grub"
+    ],
+    "similar_chinese_classes": [
+      "果实蠹蛾幼虫",
+      "草地贪夜蛾幼虫",
+      "蛴螬"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05045_ostrinia_furnacalis_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05046": {
+    "canonical_class_code": "N05046",
+    "english_name": "otiorhynchus ovatus",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "scarabaeid grub",
+      "rhopalosiphum maidis"
+    ],
+    "similar_chinese_classes": [
+      "蛴螬",
+      "玉米蚜"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05046_otiorhynchus_ovatus_001.jpg",
+      "v13_N05046_b68c3ab08696f792fd18.jpg",
+      "v13_N05046_d1f9ed2265a1b3a45712.jpg",
+      "v16_N05046_125252bfde75dbdaa83f.png",
+      "v16_N05046_96a5571977d0f2bab28f.png",
+      "v16_N05046_3bb95eb12b95c046bee5.png",
+      "v16_N05046_5baad6dfdfa81895c3b2.png"
+    ]
+  },
+  "agri_disease_pest_wiki::N05047": {
+    "canonical_class_code": "N05047",
+    "english_name": "phenacoccus solenopsis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tetranychus urticae",
+      "icerya purchasi",
+      "aphis gossypii"
+    ],
+    "similar_chinese_classes": [
+      "二斑叶螨",
+      "吹棉蚧",
+      "棉蚜"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05047_phenacoccus_solenopsis_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05048": {
+    "canonical_class_code": "N05048",
+    "english_name": "phyllocnistis citrella",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "nephotettix cincticeps",
+      "scirpophaga incertulas",
+      "plutella xylostella"
+    ],
+    "similar_chinese_classes": [
+      "绿飞虱",
+      "黄螟",
+      "小菜蛾"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05048_phyllocnistis_citrella_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05049": {
+    "canonical_class_code": "N05049",
+    "english_name": "pieris canidia",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "hebomoia glaucippe",
+      "scopula emissaria"
+    ],
+    "similar_chinese_classes": [
+      "蓝幽蝶",
+      "灰岩尺蛾"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05049_Pieris_canidia_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05050": {
+    "canonical_class_code": "N05050",
+    "english_name": "plutella xylostella",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "nilaparvata lugens",
+      "helicoverpa armigera adult",
+      "phyllocnistis citrella"
+    ],
+    "similar_chinese_classes": [
+      "褐飞虱",
+      "棉铃虫成虫",
+      "柑橘潜叶蛾"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05050_plutella_xylostella_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05051": {
+    "canonical_class_code": "N05051",
+    "english_name": "rhopalosiphum maidis",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "aphis gossypii",
+      "brevicoryne brassicae",
+      "tetranychus urticae"
+    ],
+    "similar_chinese_classes": [
+      "棉蚜",
+      "甘蓝蚜",
+      "二斑叶螨"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05051_rhopalosiphum_maidis_001.jpg",
+      "agri_disease_pest_wiki_N05051_rhopalosiphum_maidis_002.jpg",
+      "v13_N05051_8d7a21c359751106999c.jpg",
+      "v13_N05051_61a9cb108cefb5c1b047.jpg",
+      "v13_N05051_c68e2ad5378ba991652f.jpg",
+      "v13_N05051_c506001a30bd543f045a.jpg",
+      "v13_N05051_c6e238cd2f0194909dcb.jpg",
+      "v13_N05051_01892274041174fb1f94.jpg",
+      "v13_N05051_4611ff28fc5fb18cf73e.jpg",
+      "v13_N05051_82d1ecbdb7a206c98f04.jpg",
+      "v13_N05051_2cf13850f33d12611722.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05052": {
+    "canonical_class_code": "N05052",
+    "english_name": "ruspolia nitidula",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tettigonia viridissima",
+      "conocephalus fuscus",
+      "acrida cinerea"
+    ],
+    "similar_chinese_classes": [
+      "绿色蝗虫",
+      "棕色草蝗",
+      "灰蝗"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05052_Ruspolia_nitidula_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05053": {
+    "canonical_class_code": "N05053",
+    "english_name": "saccharicoccus sacchari",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tetranychus urticae",
+      "icerya purchasi",
+      "tetranychus cinnabarinus"
+    ],
+    "similar_chinese_classes": [
+      "二斑叶螨",
+      "吹棉蚧",
+      "红蜘蛛"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05053_saccharicoccus_sacchari_001.jpg",
+      "agri_disease_pest_wiki_N05053_saccharicoccus_sacchari_002.jpg",
+      "agri_disease_pest_wiki_N05053_saccharicoccus_sacchari_003.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05054": {
+    "canonical_class_code": "N05054",
+    "english_name": "scarabaeid grub",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "otiorhynchus ovatus",
+      "corn earworms"
+    ],
+    "similar_chinese_classes": [
+      "苹果根象甲",
+      "玉米螟"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05054_scarabaeidae_001.jpg",
+      "agri_disease_pest_wiki_N05054_scarabaeidae_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05055": {
+    "canonical_class_code": "N05055",
+    "english_name": "scirpophaga incertulas",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "etiella zinckenella",
+      "chilo suppressalis"
+    ],
+    "similar_chinese_classes": [
+      "豆荚螟（Etiella zinckenella）",
+      "二化螟"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05055_scirpophaga_incertulas_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05056": {
+    "canonical_class_code": "N05056",
+    "english_name": "scopula emissaria",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "scirpophaga incertulas",
+      "mamestra brassicae",
+      "spodoptera exigua"
+    ],
+    "similar_chinese_classes": [
+      "黄螟",
+      "甘蓝夜蛾",
+      "甜菜夜蛾"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05056_Scopula_Emissaria_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05057": {
+    "canonical_class_code": "N05057",
+    "english_name": "sitobion avenae",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "myzus persicae",
+      "nephotettix cincticeps",
+      "thrips tabaci"
+    ],
+    "similar_chinese_classes": [
+      "桃蚜",
+      "绿飞虱",
+      "烟蓟马"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05057_sitobion_avenae_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05058": {
+    "canonical_class_code": "N05058",
+    "english_name": "slug",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "snail",
+      "cockroach"
+    ],
+    "similar_chinese_classes": [
+      "蜗牛",
+      "蟑螂"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05058_slug_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05059": {
+    "canonical_class_code": "N05059",
+    "english_name": "snail",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "slug"
+    ],
+    "similar_chinese_classes": [
+      "蛞蝓"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05059_snail_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05060": {
+    "canonical_class_code": "N05060",
+    "english_name": "sogatella furcifera",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cicadella viridis",
+      "scirpophaga incertulas"
+    ],
+    "similar_chinese_classes": [
+      "斑叶蝉",
+      "黄螟"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05060_sogatella_furcifera_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05061": {
+    "canonical_class_code": "N05061",
+    "english_name": "solenopsis richteri",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "thrips tabaci",
+      "agriotes spp"
+    ],
+    "similar_chinese_classes": [
+      "烟蓟马",
+      "金线虫"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05061_Solenopsis_richteri_001.jpg",
+      "agri_disease_pest_wiki_N05061_Solenopsis_richteri_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05062": {
+    "canonical_class_code": "N05062",
+    "english_name": "spodoptera exigua",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "mamestra brassicae",
+      "scirpophaga incertulas",
+      "cydia pomonella"
+    ],
+    "similar_chinese_classes": [
+      "甘蓝夜蛾",
+      "黄螟",
+      "果实蠹蛾"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05062_spodoptera_exigua_001.jpg",
+      "agri_disease_pest_wiki_N05062_spodoptera_exigua_002.jpg",
+      "v13_N05062_c1e40e0a38d6ad066117.jpg",
+      "v13_N05062_e024a7435f65412a80a4.jpg",
+      "v13_N05062_aaa7921a43dbc4d634ba.jpg",
+      "v13_N05062_449f2e1f6e52270a2a9f.jpg",
+      "v13_N05062_ed323a527cb0dd9c31b0.jpg",
+      "v13_N05062_8b135741a7a422e6d251.jpg",
+      "v13_N05062_1e6690fb1ba2ab5c420f.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05063": {
+    "canonical_class_code": "N05063",
+    "english_name": "adult spodoptera frugiperda",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "cydia pomonella",
+      "agrotis ypsilon",
+      "chilo suppressalis"
+    ],
+    "similar_chinese_classes": [
+      "果实蠹蛾",
+      "地老虎",
+      "二化螟"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05063_spodoptera_frugiperda_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05064": {
+    "canonical_class_code": "N05064",
+    "english_name": "spodoptera frugiperda larva",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "corn earworms",
+      "caterpillar"
+    ],
+    "similar_chinese_classes": [
+      "玉米螟",
+      "毛毛虫"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05064_spodoptera_frugiperda_001.jpg",
+      "agri_disease_pest_wiki_N05064_spodoptera_frugiperda_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05065": {
+    "canonical_class_code": "N05065",
+    "english_name": "tetranychus cinnabarinus",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tetranychus urticae",
+      "jute red mite",
+      "rhopalosiphum maidis"
+    ],
+    "similar_chinese_classes": [
+      "二斑叶螨",
+      "黄麻红螨",
+      "玉米蚜"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05065_tetranychus_cinnabarinus_001.jpg",
+      "agri_disease_pest_wiki_N05065_tetranychus_cinnabarinus_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05066": {
+    "canonical_class_code": "N05066",
+    "english_name": "tetranychus urticae",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tetranychus cinnabarinus",
+      "myzus persicae",
+      "rhopalosiphum maidis"
+    ],
+    "similar_chinese_classes": [
+      "红蜘蛛",
+      "桃蚜",
+      "玉米蚜"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05066_tetranychus_urticae_001.jpg",
+      "agri_disease_pest_wiki_N05066_tetranychus_urticae_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05067": {
+    "canonical_class_code": "N05067",
+    "english_name": "tettigonia viridissima",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "ruspolia nitidula",
+      "conocephalus fuscus",
+      "acrida cinerea"
+    ],
+    "similar_chinese_classes": [
+      "非洲蝗虫",
+      "棕色草蝗",
+      "灰蝗"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05067_Tettigonia_viridissima_001.jpg",
+      "agri_disease_pest_wiki_N05067_Tettigonia_viridissima_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05068": {
+    "canonical_class_code": "N05068",
+    "english_name": "thrips tabaci",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "myzus persicae",
+      "frankliniella occidentalis",
+      "scirpophaga incertulas"
+    ],
+    "similar_chinese_classes": [
+      "桃蚜",
+      "西花蓟马",
+      "黄螟"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05068_thrips_tabaci_001.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05069": {
+    "canonical_class_code": "N05069",
+    "english_name": "tipula maxima",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "haematopota pluvialis",
+      "mosquito"
+    ],
+    "similar_chinese_classes": [
+      "雨虻",
+      "蚊子"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05069_Tipula_maxima_001.jpg",
+      "agri_disease_pest_wiki_N05069_Tipula_maxima_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05070": {
+    "canonical_class_code": "N05070",
+    "english_name": "tipula paludosa",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "tipula maxima",
+      "bactrocera dorsalis",
+      "cicadella viridis"
+    ],
+    "similar_chinese_classes": [
+      "大摇蚊",
+      "东方果实蝇",
+      "斑叶蝉"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05070_Tipula_paludosa_001.jpg",
+      "agri_disease_pest_wiki_N05070_Tipula_paludosa_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05071": {
+    "canonical_class_code": "N05071",
+    "english_name": "tomato hornworms",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "helicoverpa armigera larva",
+      "spodoptera frugiperda larva",
+      "corn earworms"
+    ],
+    "similar_chinese_classes": [
+      "棉铃虫幼体",
+      "草地贪夜蛾幼虫",
+      "玉米螟"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05071_Tomato_Hornworms_001.jpg",
+      "agri_disease_pest_wiki_N05071_Tomato_Hornworms_002.jpg"
+    ]
+  },
+  "agri_disease_pest_wiki::N05072": {
+    "canonical_class_code": "N05072",
+    "english_name": "troides helena",
+    "source_dataset": "agri_disease_pest_wiki",
+    "similar_english_classes": [
+      "anoplophora chinensis",
+      "pieris canidia",
+      "tipula paludosa"
+    ],
+    "similar_chinese_classes": [
+      "柑橘天牛",
+      "白菜蛾",
+      "湿地蚊"
+    ],
+    "local_reference_images": [
+      "agri_disease_pest_wiki_N05072_Troides_helena_001.jpg",
+      "agri_disease_pest_wiki_N05072_Troides_helena_002.jpg"
+    ]
+  }
+}

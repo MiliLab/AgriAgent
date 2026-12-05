@@ -1,0 +1,751 @@
+[
+  {
+    "index": 0,
+    "canonical_class_code": "N04001",
+    "english_name": "apple black rot",
+    "chinese_name": "苹果黑腐病",
+    "domain": "disease"
+  },
+  {
+    "index": 1,
+    "canonical_class_code": "N04002",
+    "english_name": "apple cedar apple rust",
+    "chinese_name": "苹果雪松锈病",
+    "domain": "disease"
+  },
+  {
+    "index": 2,
+    "canonical_class_code": "N04003",
+    "english_name": "apple frog eye leaf spot",
+    "chinese_name": "苹果蛙眼叶斑病",
+    "domain": "disease"
+  },
+  {
+    "index": 3,
+    "canonical_class_code": "N04005",
+    "english_name": "apple fruit scab",
+    "chinese_name": "苹果果实黑星病",
+    "domain": "disease"
+  },
+  {
+    "index": 4,
+    "canonical_class_code": "N04006",
+    "english_name": "apple leaf healthy",
+    "chinese_name": "苹果健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 5,
+    "canonical_class_code": "N04007",
+    "english_name": "apple leaf scab",
+    "chinese_name": "苹果叶片黑星病",
+    "domain": "disease"
+  },
+  {
+    "index": 6,
+    "canonical_class_code": "N04011",
+    "english_name": "apple anthracnose",
+    "chinese_name": "苹果炭疽病",
+    "domain": "disease"
+  },
+  {
+    "index": 7,
+    "canonical_class_code": "N04012",
+    "english_name": "apricot blight leaf disease",
+    "chinese_name": "杏叶枯病",
+    "domain": "disease"
+  },
+  {
+    "index": 8,
+    "canonical_class_code": "N04014",
+    "english_name": "apricot shot hole",
+    "chinese_name": "杏穿孔病",
+    "domain": "disease"
+  },
+  {
+    "index": 9,
+    "canonical_class_code": "N04015",
+    "english_name": "bean fungal leaf disease",
+    "chinese_name": "豆类真菌性叶部病害",
+    "domain": "disease"
+  },
+  {
+    "index": 10,
+    "canonical_class_code": "N04016",
+    "english_name": "healthy bean leaf",
+    "chinese_name": "豆子健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 11,
+    "canonical_class_code": "N04017",
+    "english_name": "bean rust",
+    "chinese_name": "豆子锈病",
+    "domain": "disease"
+  },
+  {
+    "index": 12,
+    "canonical_class_code": "N04019",
+    "english_name": "soybean healthy leaf",
+    "chinese_name": "大豆健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 13,
+    "canonical_class_code": "N04023",
+    "english_name": "carambola fruit borer disease",
+    "chinese_name": "杨桃蛀虫病",
+    "domain": "disease"
+  },
+  {
+    "index": 14,
+    "canonical_class_code": "N04024",
+    "english_name": "carambola healthy leaf",
+    "chinese_name": "杨桃健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 15,
+    "canonical_class_code": "N04027",
+    "english_name": "cherry brown spot",
+    "chinese_name": "樱桃褐斑病",
+    "domain": "disease"
+  },
+  {
+    "index": 16,
+    "canonical_class_code": "N04029",
+    "english_name": "cherry normal leaf",
+    "chinese_name": "樱桃健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 17,
+    "canonical_class_code": "N04030",
+    "english_name": "cherry purple leaf spot",
+    "chinese_name": "樱桃紫色叶斑病",
+    "domain": "disease"
+  },
+  {
+    "index": 18,
+    "canonical_class_code": "N04032",
+    "english_name": "cherry powdery mildew",
+    "chinese_name": "樱桃白粉病",
+    "domain": "disease"
+  },
+  {
+    "index": 19,
+    "canonical_class_code": "N04034",
+    "english_name": "citrus black spot",
+    "chinese_name": "柑橘黑斑病",
+    "domain": "disease"
+  },
+  {
+    "index": 20,
+    "canonical_class_code": "N04038",
+    "english_name": "citrus greening",
+    "chinese_name": "柑橘黄龙病",
+    "domain": "disease"
+  },
+  {
+    "index": 21,
+    "canonical_class_code": "N04040",
+    "english_name": "corn pests nibble",
+    "chinese_name": "玉米害虫啃食",
+    "domain": "disease"
+  },
+  {
+    "index": 22,
+    "canonical_class_code": "N04042",
+    "english_name": "corn gray leaf spot (cercospora leaf spot)",
+    "chinese_name": "玉米灰斑病",
+    "domain": "disease"
+  },
+  {
+    "index": 23,
+    "canonical_class_code": "N04044",
+    "english_name": "corn common smut ustilago maydis",
+    "chinese_name": "玉米瘤黑粉病",
+    "domain": "disease"
+  },
+  {
+    "index": 24,
+    "canonical_class_code": "N04045",
+    "english_name": "corn ear rot",
+    "chinese_name": "玉米穗腐病",
+    "domain": "disease"
+  },
+  {
+    "index": 25,
+    "canonical_class_code": "N04046",
+    "english_name": "corn healthy leaf",
+    "chinese_name": "玉米健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 26,
+    "canonical_class_code": "N04049",
+    "english_name": "corn rough dwarf disease mrdd",
+    "chinese_name": "玉米粗缩病",
+    "domain": "disease"
+  },
+  {
+    "index": 27,
+    "canonical_class_code": "N04051",
+    "english_name": "southern corn leaf blight (cochliobolus heterostrophus)",
+    "chinese_name": "玉米小斑病",
+    "domain": "disease"
+  },
+  {
+    "index": 28,
+    "canonical_class_code": "N04053",
+    "english_name": "fig leaf blight",
+    "chinese_name": "无花果叶枯病",
+    "domain": "disease"
+  },
+  {
+    "index": 29,
+    "canonical_class_code": "N04057",
+    "english_name": "grape anthracnose",
+    "chinese_name": "葡萄炭疽病",
+    "domain": "disease"
+  },
+  {
+    "index": 30,
+    "canonical_class_code": "N04058",
+    "english_name": "grape brown spot disease",
+    "chinese_name": "葡萄褐斑病",
+    "domain": "disease"
+  },
+  {
+    "index": 31,
+    "canonical_class_code": "N04061",
+    "english_name": "grape leaf powdery mildew",
+    "chinese_name": "葡萄叶片白粉病",
+    "domain": "disease"
+  },
+  {
+    "index": 32,
+    "canonical_class_code": "N04063",
+    "english_name": "grape black rot",
+    "chinese_name": "葡萄黑腐病",
+    "domain": "disease"
+  },
+  {
+    "index": 33,
+    "canonical_class_code": "N04064",
+    "english_name": "grape esca",
+    "chinese_name": "葡萄黑麻病",
+    "domain": "disease"
+  },
+  {
+    "index": 34,
+    "canonical_class_code": "N04068",
+    "english_name": "peach bacterial spot",
+    "chinese_name": "桃树细菌性穿孔病",
+    "domain": "disease"
+  },
+  {
+    "index": 35,
+    "canonical_class_code": "N04070",
+    "english_name": "pear black spot",
+    "chinese_name": "梨黑斑病",
+    "domain": "disease"
+  },
+  {
+    "index": 36,
+    "canonical_class_code": "N04072",
+    "english_name": "healthy pear leaf",
+    "chinese_name": "梨健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 37,
+    "canonical_class_code": "N04073",
+    "english_name": "pepper anthracnose",
+    "chinese_name": "辣椒炭疽病",
+    "domain": "disease"
+  },
+  {
+    "index": 38,
+    "canonical_class_code": "N04075",
+    "english_name": "bell pepper bacterial spot",
+    "chinese_name": "甜椒细菌性斑点病",
+    "domain": "disease"
+  },
+  {
+    "index": 39,
+    "canonical_class_code": "N04076",
+    "english_name": "pepper bell healthy",
+    "chinese_name": "甜椒健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 40,
+    "canonical_class_code": "N04080",
+    "english_name": "pomegranate anthracnose",
+    "chinese_name": "石榴炭疽病",
+    "domain": "disease"
+  },
+  {
+    "index": 41,
+    "canonical_class_code": "N04081",
+    "english_name": "pomegranate bacterial blight",
+    "chinese_name": "石榴细菌性斑点病",
+    "domain": "disease"
+  },
+  {
+    "index": 42,
+    "canonical_class_code": "N04086",
+    "english_name": "potato early blight",
+    "chinese_name": "马铃薯早疫病",
+    "domain": "disease"
+  },
+  {
+    "index": 43,
+    "canonical_class_code": "N04088",
+    "english_name": "healthy potato leaf",
+    "chinese_name": "马铃薯健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 44,
+    "canonical_class_code": "N04090",
+    "english_name": "raspberry leaf healthy",
+    "chinese_name": "树莓健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 45,
+    "canonical_class_code": "N04094",
+    "english_name": "rice panicle blight (fusarium spp )",
+    "chinese_name": "水稻穗腐病",
+    "domain": "disease"
+  },
+  {
+    "index": 46,
+    "canonical_class_code": "N04096",
+    "english_name": "squash powdery mildew",
+    "chinese_name": "南瓜白粉病",
+    "domain": "disease"
+  },
+  {
+    "index": 47,
+    "canonical_class_code": "N04100",
+    "english_name": "strawberry fusarium wilt",
+    "chinese_name": "草莓枯萎病",
+    "domain": "disease"
+  },
+  {
+    "index": 48,
+    "canonical_class_code": "N04102",
+    "english_name": "healthy strawberry leaf",
+    "chinese_name": "草莓健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 49,
+    "canonical_class_code": "N04104",
+    "english_name": "strawberry leaf spot",
+    "chinese_name": "草莓叶斑病",
+    "domain": "disease"
+  },
+  {
+    "index": 50,
+    "canonical_class_code": "N04105",
+    "english_name": "strawberry powdery mildew fruit",
+    "chinese_name": "草莓白粉病果实",
+    "domain": "disease"
+  },
+  {
+    "index": 51,
+    "canonical_class_code": "N04107",
+    "english_name": "sunflower downy mildew",
+    "chinese_name": "向日葵霜霉病",
+    "domain": "disease"
+  },
+  {
+    "index": 52,
+    "canonical_class_code": "N04108",
+    "english_name": "sunflower healthy leaf",
+    "chinese_name": "向日葵健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 53,
+    "canonical_class_code": "N04111",
+    "english_name": "tomato early blight",
+    "chinese_name": "番茄早疫病",
+    "domain": "disease"
+  },
+  {
+    "index": 54,
+    "canonical_class_code": "N04112",
+    "english_name": "tomato bacterial spot",
+    "chinese_name": "番茄斑点病",
+    "domain": "disease"
+  },
+  {
+    "index": 55,
+    "canonical_class_code": "N04113",
+    "english_name": "tomato blight",
+    "chinese_name": "番茄枯叶病",
+    "domain": "disease"
+  },
+  {
+    "index": 56,
+    "canonical_class_code": "N04117",
+    "english_name": "tomato fusarium root rot",
+    "chinese_name": "番茄根腐病",
+    "domain": "disease"
+  },
+  {
+    "index": 57,
+    "canonical_class_code": "N04118",
+    "english_name": "tomato late blight",
+    "chinese_name": "番茄晚疫病",
+    "domain": "disease"
+  },
+  {
+    "index": 58,
+    "canonical_class_code": "N04120",
+    "english_name": "tomato leaf mold",
+    "chinese_name": "番茄叶霉病",
+    "domain": "disease"
+  },
+  {
+    "index": 59,
+    "canonical_class_code": "N04122",
+    "english_name": "tomato pseudomonas syringae pv tomato",
+    "chinese_name": "番茄细菌性斑点病",
+    "domain": "disease"
+  },
+  {
+    "index": 60,
+    "canonical_class_code": "N04125",
+    "english_name": "tomato two-spotted spider mite infestation",
+    "chinese_name": "番茄二斑叶螨病",
+    "domain": "disease"
+  },
+  {
+    "index": 61,
+    "canonical_class_code": "N04126",
+    "english_name": "tomato target spot",
+    "chinese_name": "番茄靶斑病",
+    "domain": "disease"
+  },
+  {
+    "index": 62,
+    "canonical_class_code": "N04128",
+    "english_name": "tomato yellow leaf curl disease",
+    "chinese_name": "番茄黄化曲叶病毒病",
+    "domain": "disease"
+  },
+  {
+    "index": 63,
+    "canonical_class_code": "N04129",
+    "english_name": "walnut anthracnose",
+    "chinese_name": "核桃炭疽病",
+    "domain": "disease"
+  },
+  {
+    "index": 64,
+    "canonical_class_code": "N04130",
+    "english_name": "walnut leaf anthracnose",
+    "chinese_name": "核桃叶片炭疽病",
+    "domain": "disease"
+  },
+  {
+    "index": 65,
+    "canonical_class_code": "N04132",
+    "english_name": "walnut brown spot",
+    "chinese_name": "核桃褐斑病",
+    "domain": "disease"
+  },
+  {
+    "index": 66,
+    "canonical_class_code": "N04133",
+    "english_name": "walnut gumosis",
+    "chinese_name": "核桃流胶病",
+    "domain": "disease"
+  },
+  {
+    "index": 67,
+    "canonical_class_code": "N04134",
+    "english_name": "walnut normal leaf",
+    "chinese_name": "核桃健康叶片",
+    "domain": "disease"
+  },
+  {
+    "index": 68,
+    "canonical_class_code": "N04135",
+    "english_name": "walnut red rust",
+    "chinese_name": "核桃斑点病",
+    "domain": "disease"
+  },
+  {
+    "index": 69,
+    "canonical_class_code": "N04136",
+    "english_name": "walnut shot hole",
+    "chinese_name": "核桃穿孔病",
+    "domain": "disease"
+  },
+  {
+    "index": 70,
+    "canonical_class_code": "N04140",
+    "english_name": "wheat fusarium head blight (fusarium graminearum)",
+    "chinese_name": "小麦赤霉病",
+    "domain": "disease"
+  },
+  {
+    "index": 71,
+    "canonical_class_code": "N04144",
+    "english_name": "wheat stripe rust",
+    "chinese_name": "小麦条锈病",
+    "domain": "disease"
+  },
+  {
+    "index": 72,
+    "canonical_class_code": "N05001",
+    "english_name": "house cricket",
+    "chinese_name": "家蟋蟀",
+    "domain": "pest"
+  },
+  {
+    "index": 73,
+    "canonical_class_code": "N05004",
+    "english_name": "agrotis ypsilon",
+    "chinese_name": "地老虎",
+    "domain": "pest"
+  },
+  {
+    "index": 74,
+    "canonical_class_code": "N05005",
+    "english_name": "anoplophora chinensis",
+    "chinese_name": "柑橘天牛",
+    "domain": "pest"
+  },
+  {
+    "index": 75,
+    "canonical_class_code": "N05008",
+    "english_name": "bactrocera dorsalis",
+    "chinese_name": "东方果实蝇",
+    "domain": "pest"
+  },
+  {
+    "index": 76,
+    "canonical_class_code": "N05009",
+    "english_name": "brevicoryne brassicae",
+    "chinese_name": "甘蓝蚜",
+    "domain": "pest"
+  },
+  {
+    "index": 77,
+    "canonical_class_code": "N05011",
+    "english_name": "ceratitis capitata",
+    "chinese_name": "地中海实蝇",
+    "domain": "pest"
+  },
+  {
+    "index": 78,
+    "canonical_class_code": "N05014",
+    "english_name": "cicadella viridis",
+    "chinese_name": "斑叶蝉",
+    "domain": "pest"
+  },
+  {
+    "index": 79,
+    "canonical_class_code": "N05018",
+    "english_name": "cosmopolites sordidus",
+    "chinese_name": "香蕉象甲",
+    "domain": "pest"
+  },
+  {
+    "index": 80,
+    "canonical_class_code": "N05020",
+    "english_name": "cydia pomonella larva",
+    "chinese_name": "果实蠹蛾幼虫",
+    "domain": "pest"
+  },
+  {
+    "index": 81,
+    "canonical_class_code": "N05021",
+    "english_name": "empoasca fabae",
+    "chinese_name": "甘薯叶蝉",
+    "domain": "pest"
+  },
+  {
+    "index": 82,
+    "canonical_class_code": "N05022",
+    "english_name": "etiella zinckenella",
+    "chinese_name": "豆荚螟（Etiella zinckenella）",
+    "domain": "pest"
+  },
+  {
+    "index": 83,
+    "canonical_class_code": "N05025",
+    "english_name": "gryllotalpa orientalis",
+    "chinese_name": "蝼蛄",
+    "domain": "pest"
+  },
+  {
+    "index": 84,
+    "canonical_class_code": "N05026",
+    "english_name": "gryllus bimaculatus",
+    "chinese_name": "双斑蟋蟀",
+    "domain": "pest"
+  },
+  {
+    "index": 85,
+    "canonical_class_code": "N05029",
+    "english_name": "helicoverpa armigera larva",
+    "chinese_name": "棉铃虫幼体",
+    "domain": "pest"
+  },
+  {
+    "index": 86,
+    "canonical_class_code": "N05032",
+    "english_name": "icerya purchasi",
+    "chinese_name": "吹棉蚧",
+    "domain": "pest"
+  },
+  {
+    "index": 87,
+    "canonical_class_code": "N05036",
+    "english_name": "mamestra brassicae",
+    "chinese_name": "甘蓝夜蛾",
+    "domain": "pest"
+  },
+  {
+    "index": 88,
+    "canonical_class_code": "N05038",
+    "english_name": "mecopoda elongata",
+    "chinese_name": "长腿蚂蚁",
+    "domain": "pest"
+  },
+  {
+    "index": 89,
+    "canonical_class_code": "N05040",
+    "english_name": "mythimna separata",
+    "chinese_name": "稻苞虫",
+    "domain": "pest"
+  },
+  {
+    "index": 90,
+    "canonical_class_code": "N05041",
+    "english_name": "myzus persicae",
+    "chinese_name": "桃蚜",
+    "domain": "pest"
+  },
+  {
+    "index": 91,
+    "canonical_class_code": "N05042",
+    "english_name": "nephotettix cincticeps",
+    "chinese_name": "绿飞虱",
+    "domain": "pest"
+  },
+  {
+    "index": 92,
+    "canonical_class_code": "N05046",
+    "english_name": "otiorhynchus ovatus",
+    "chinese_name": "苹果根象甲",
+    "domain": "pest"
+  },
+  {
+    "index": 93,
+    "canonical_class_code": "N05047",
+    "english_name": "phenacoccus solenopsis",
+    "chinese_name": "棉蚧",
+    "domain": "pest"
+  },
+  {
+    "index": 94,
+    "canonical_class_code": "N05048",
+    "english_name": "phyllocnistis citrella",
+    "chinese_name": "柑橘潜叶蛾",
+    "domain": "pest"
+  },
+  {
+    "index": 95,
+    "canonical_class_code": "N05049",
+    "english_name": "pieris canidia",
+    "chinese_name": "白菜蛾",
+    "domain": "pest"
+  },
+  {
+    "index": 96,
+    "canonical_class_code": "N05054",
+    "english_name": "scarabaeid grub",
+    "chinese_name": "蛴螬",
+    "domain": "pest"
+  },
+  {
+    "index": 97,
+    "canonical_class_code": "N05055",
+    "english_name": "scirpophaga incertulas",
+    "chinese_name": "黄螟",
+    "domain": "pest"
+  },
+  {
+    "index": 98,
+    "canonical_class_code": "N05058",
+    "english_name": "slug",
+    "chinese_name": "蛞蝓",
+    "domain": "pest"
+  },
+  {
+    "index": 99,
+    "canonical_class_code": "N05060",
+    "english_name": "sogatella furcifera",
+    "chinese_name": "白背飞虱",
+    "domain": "pest"
+  },
+  {
+    "index": 100,
+    "canonical_class_code": "N05061",
+    "english_name": "solenopsis richteri",
+    "chinese_name": "黑火蚁",
+    "domain": "pest"
+  },
+  {
+    "index": 101,
+    "canonical_class_code": "N05062",
+    "english_name": "spodoptera exigua",
+    "chinese_name": "甜菜夜蛾",
+    "domain": "pest"
+  },
+  {
+    "index": 102,
+    "canonical_class_code": "N05064",
+    "english_name": "spodoptera frugiperda larva",
+    "chinese_name": "草地贪夜蛾幼虫",
+    "domain": "pest"
+  },
+  {
+    "index": 103,
+    "canonical_class_code": "N05066",
+    "english_name": "tetranychus urticae",
+    "chinese_name": "二斑叶螨",
+    "domain": "pest"
+  },
+  {
+    "index": 104,
+    "canonical_class_code": "N05067",
+    "english_name": "tettigonia viridissima",
+    "chinese_name": "绿色蝗虫",
+    "domain": "pest"
+  },
+  {
+    "index": 105,
+    "canonical_class_code": "N05069",
+    "english_name": "tipula maxima",
+    "chinese_name": "大摇蚊",
+    "domain": "pest"
+  },
+  {
+    "index": 106,
+    "canonical_class_code": "N05072",
+    "english_name": "troides helena",
+    "chinese_name": "扁蜂蝶",
+    "domain": "pest"
+  }
+]
