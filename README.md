@@ -1,11 +1,11 @@
 <div align="center">
 
-<h1>AgriAgent</h1>
+<h1>🌱 AgriAgent</h1>
 
 <h3>An evidence-grounded differential reasoning agent for open-world fine-grained visual recognition in agriculture</h3>
 
 <p>
-  <strong>Lei Liu</strong><sup>1,3,*</sup> · <strong>Wentao Jiang</strong><sup>2,*</sup> · <strong>Jing Zhang</strong><sup>2,*,†</sup> · <strong>Yuefeng Du</strong><sup>1,†</sup><br>
+  <strong>Lei Liu</strong><sup>1,3,*</sup> · <strong>Wentao Jiang</strong><sup>2,*</sup> · <strong>Jing Zhang</strong><sup>2,*,†</sup> · Yuefeng Du<sup>1,†</sup><br>
   Tao Huang<sup>2</sup> · Guorun Li<sup>1</sup> · Xiaoyu Li<sup>1</sup> · Yufei Xu<sup>2</sup><br>
   Bo Du<sup>2</sup> · Zhenghe Song<sup>1</sup> · Hongwen Li<sup>1</sup> · Dacheng Tao<sup>3,†</sup>
 </p>
@@ -20,7 +20,7 @@
   <img alt="Hugging Face: Coming Soon" src="https://img.shields.io/badge/Hugging%20Face-Coming%20Soon-F9CB43?style=flat-square&amp;logo=huggingface&amp;logoColor=231F20">
 </p>
 
-<p><a href="#method">Method</a> · <a href="#results">Results</a> · <a href="#quick-start">Quick Start</a> · <a href="#evaluation">Evaluation</a></p>
+<p><a href="#method">🔬 Method</a> · <a href="#results">📊 Results</a> · <a href="#quick-start">🚀 Quick Start</a> · <a href="#evaluation">🎯 Evaluation</a></p>
 
 </div>
 
