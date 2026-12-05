@@ -87,11 +87,11 @@ Place the original assets at the paths below, or adjust the command arguments. K
 
 | Example path | Required asset |
 | :--- | :--- |
-| `assets/agent-epoch6/` | Fine-tuned OpenAgri Qwen3-VL-4B Epoch 6 checkpoint |
+| `assets/agriagent/` | AgriAgent checkpoint fine-tuned from Qwen3-VL-4B |
 | `assets/classifier/model_best.pth.tar` | ViT-L/16 checkpoint matching the 107-class label order in `config/classifier_labels.json` |
 | `assets/siglip2/` | Original SigLIP 2 So400m patch16 NaFlex encoder |
 | `assets/reranker/` | Qwen3-VL-Reranker-2B, snapshot `4bd860ac4f15ad1897a214615cccc700f8f71818` |
-| `assets/wiki-v16/` | AgriKB snapshot with `index.db`, `manifest.json`, `catalog.json`, `neighbors.jsonl`, `canonical_label_registry.jsonl`, and the `images/` directory |
+| `assets/agrikb/` | AgriKB snapshot with `index.db`, `manifest.json`, `catalog.json`, `neighbors.jsonl`, `canonical_label_registry.jsonl`, and the `images/` directory |
 | `assets/queries/` | An image directory. A single image path also works. |
 
 The AgriKB snapshot used by the inference commands covers 211 classes, with 244 source entries and 525 reference images.
@@ -103,7 +103,7 @@ Run each command in its own terminal. Use a fresh run directory for each run. Th
 ~~~bash
 # Terminal 1 · SigLIP 2 and the AgriKB knowledge bank
 .venv-agent/bin/python -m agent.serve_kb \
-  --kb assets/wiki-v16 --siglip assets/siglip2 \
+  --kb assets/agrikb --siglip assets/siglip2 \
   --cache outputs/agriagent-quickstart/kb-cache
 ~~~
 
@@ -116,7 +116,7 @@ CUDA_VISIBLE_DEVICES=1 .venv-model/bin/python -m agent.serve_reranker \
 ~~~bash
 # Terminal 3 · the vision-language model used for both stages
 CUDA_VISIBLE_DEVICES=0 .venv-model/bin/python -m agent.serve_vlm \
-  --model-path assets/agent-epoch6 --port 18082 \
+  --model-path assets/agriagent --served-model-name agriagent --port 18082 \
   --run-dir outputs/agriagent-quickstart/vlm
 ~~~
 
@@ -134,8 +134,8 @@ In a fourth terminal, generate a query manifest and classifier cards, then run A
 .venv-agent/bin/python -m agent.run \
   --manifest outputs/agriagent-quickstart/input/public.jsonl \
   --cards outputs/agriagent-quickstart/input/classifier_cards.jsonl \
-  --siglip assets/siglip2 --image-root assets/wiki-v16/images \
-  --out outputs/agriagent-quickstart/prediction
+  --siglip assets/siglip2 --image-root assets/agrikb/images \
+  --model agriagent --out outputs/agriagent-quickstart/prediction
 ~~~
 
 | Output file | Contents |
@@ -174,9 +174,9 @@ Replay archived OpenAgri review answers on CPU to check both predictions for eac
 ~~~bash
 .venv-agent/bin/python -m agent.replay \
   --archive-run /path/to/openagri-run \
-  --image-root assets/wiki-v16/images
+  --image-root assets/agrikb/images
 ~~~
 
-The benchmark used two A800 GPUs, each serving an identical Epoch 6 replica with a 65,536-token context, up to eight concurrent sequences, and up to seven images per request. GPU 1 also hosted the reranker. For this layout, give the second replica its own run directory and use `--port 18083 --memory-fraction 0.5`. Pass `--api-base http://127.0.0.1:18082/v1 --api-base http://127.0.0.1:18083/v1` to `agent.run`. Both orders for a given image go to the same replica.
+The benchmark used two A800 GPUs, each serving an identical AgriAgent replica with a 65,536-token context, up to eight concurrent sequences, and up to seven images per request. GPU 1 also hosted the reranker. For this layout, give the second replica its own run directory and use `--port 18083 --memory-fraction 0.5`. Pass `--api-base http://127.0.0.1:18082/v1 --api-base http://127.0.0.1:18083/v1` to `agent.run`. Both orders for a given image go to the same replica.
 
 See the source and license for the bundled Qwen reranker. [Third-party notices](THIRD_PARTY.md)
