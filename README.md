@@ -2,29 +2,50 @@
 
 <h1>AgriAgent</h1>
 
-<strong>Visual recognition of crop diseases and pests with classifier-guided retrieval and two-order review</strong>
+<h3>An evidence-grounded differential reasoning agent for open-world fine-grained visual recognition in agriculture</h3>
 
-<p><a href="#method">Method</a> · <a href="#benchmark">Benchmark</a> · <a href="#quick-start">Quick Start</a> · <a href="#evaluation">Evaluation</a></p>
+<p>
+  <strong>Lei Liu</strong><sup>1,3,*</sup> · <strong>Wentao Jiang</strong><sup>2,*</sup> · <strong>Jing Zhang</strong><sup>2,*,†</sup> · <strong>Yuefeng Du</strong><sup>1,†</sup><br>
+  Tao Huang<sup>2</sup> · Guorun Li<sup>1</sup> · Xiaoyu Li<sup>1</sup> · Yufei Xu<sup>2</sup><br>
+  Bo Du<sup>2</sup> · Zhenghe Song<sup>1</sup> · Hongwen Li<sup>1</sup> · Dacheng Tao<sup>3,†</sup>
+</p>
+
+<p>
+  <sup>1</sup> China Agricultural University · <sup>2</sup> Wuhan University · <sup>3</sup> Nanyang Technological University<br>
+  <sub>* Equal contribution · † Corresponding authors</sub>
+</p>
+
+<p>
+  <img alt="arXiv: Coming Soon" src="https://img.shields.io/badge/arXiv-Coming%20Soon-B31B1B?style=flat-square&amp;logo=arxiv&amp;logoColor=white">
+  <img alt="Hugging Face: Coming Soon" src="https://img.shields.io/badge/Hugging%20Face-Coming%20Soon-F9CB43?style=flat-square&amp;logo=huggingface&amp;logoColor=231F20">
+</p>
+
+<p><a href="#method">Method</a> · <a href="#results">Results</a> · <a href="#quick-start">Quick Start</a> · <a href="#evaluation">Evaluation</a></p>
 
 </div>
 
-AgriAgent identifies crop diseases and pests from images, including classes outside its image classifier's label set. It uses a fine-tuned Qwen3-VL-4B model to compare visible traits with reference images and descriptions. On **OpenAgri v3 Test1019**, the review step raised accuracy from **67.62% to 69.77%**.
+<p align="center">
+  <a href="figures/agriagent-overview.png"><img src="figures/agriagent-overview.png" alt="AgriAgent workflow with a specialist classifier, AgriKB retrieval, and two-order review" width="900"></a><br>
+  <em>AgriAgent compares classifier and retrieval evidence, then reviews disagreements in both candidate orders.</em>
+</p>
+
+AgriAgent identifies crop diseases and pests from images, including classes outside its image classifier's label set. It combines classifier predictions with retrieved reference images and descriptions, then reviews disagreements between the two sources. On the **OpenAgri test set**, review improved accuracy from **67.62% to 69.77%** across 1,019 images.
 
 ## Method
 
-1. **Initial recognition.** AgriAgent records visible traits and obtains the top three predictions from a 107-class ViT-L/16 classifier. It performs one to three searches using the query image, a class name, or a description. For visual search, SigLIP 2 retrieves up to 20 distinct classes from the reference bank using weighted reciprocal rank fusion of image and text rankings. Qwen3-VL-Reranker-2B returns the top three for comparison. The agent answers with an English class name or `INSUFFICIENT_EVIDENCE`. A frozen alias table maps the answer to a canonical class code.
-2. **Two-order review.** When the classifier's top class and the first reranked visual search's top class differ, the agent compares the candidates with one reference image each. The query image and both references must have distinct SHA-256 hashes. The agent reviews the pair twice, swapping the candidates and their images together. It adopts the agreed class when both reviews finish normally and select the same class, the initial prediction is one of the two candidates, and the initial trace is error-free. Otherwise it keeps the initial prediction.
+1. **Recognize from visual evidence.** AgriAgent uses a fine-tuned Qwen3-VL-4B model to describe visible traits and compare candidates. A ViT-L/16 classifier proposes three classes. AgriAgent then searches by image, name, or description. SigLIP 2 and a Qwen visual reranker bring the most relevant references into the comparison.
+2. **Review conflicting candidates.** When the classifier and the first reranked visual search favor different classes, AgriAgent compares one reference image per candidate in both presentation orders. It adopts the agreed class when both reviews select the same candidate and the initial prediction belongs to the pair.
 
-## Benchmark
+## Results
 
-| OpenAgri v3 Test1019 | Correct / Images | Accuracy |
+| OpenAgri test set | Correct / Images | Accuracy |
 | :--- | ---: | ---: |
 | Initial recognition | 689 / 1,019 | 67.62% |
 | **After two-order review** | **711 / 1,019** | **69.77%** |
-| Known classes after review (107 classifier classes) | 471 / 545 | 86.42% |
-| Unknown classes after review (104 other classes) | 240 / 474 | 50.63% |
+| Classes covered by the classifier (107) | 471 / 545 | 86.42% |
+| Classes outside the classifier label set (104) | 240 / 474 | 50.63% |
 
-Accuracy uses exact canonical-code matching. Unmapped answers count as incorrect. Final macro accuracy across 211 classes was 68.84%. The top candidates disagreed for 682 images. Review changed 83 predictions, correcting 42 and introducing 20 errors.
+Final macro accuracy across the 211 classes was **68.84%**.
 
 ## Quick Start
 
@@ -47,10 +68,10 @@ Place the original assets at the paths below, or adjust the command arguments. K
 | `assets/classifier/model_best.pth.tar` | ViT-L/16 checkpoint matching the 107-class label order in `config/classifier_labels.json` |
 | `assets/siglip2/` | Original SigLIP 2 So400m patch16 NaFlex encoder |
 | `assets/reranker/` | Qwen3-VL-Reranker-2B, snapshot `4bd860ac4f15ad1897a214615cccc700f8f71818` |
-| `assets/wiki-v16/` | Original v16 snapshot with `index.db`, `manifest.json`, `catalog.json`, `neighbors.jsonl`, `canonical_label_registry.jsonl`, and the `images/` directory |
+| `assets/wiki-v16/` | AgriKB snapshot with `index.db`, `manifest.json`, `catalog.json`, `neighbors.jsonl`, `canonical_label_registry.jsonl`, and the `images/` directory |
 | `assets/queries/` | An image directory. A single image path also works. |
 
-The release configuration restricts the v16 bank to 211 canonical classes, 244 source entries, and 525 reference images. With the layout above, check the main weights and index against the frozen checksums.
+The knowledge bank used for inference covers 211 classes, with 244 source entries and 525 reference images. Verify the model weights and index with the release checksums.
 
 ~~~bash
 sha256sum -c config/external_assets.sha256
@@ -61,7 +82,7 @@ sha256sum -c config/external_assets.sha256
 Run each command in its own terminal. Use a fresh run directory for each run. The two-GPU example places the agent model on GPU 0 and the visual reranker on GPU 1. Wait for all three services to finish loading before running inference.
 
 ~~~bash
-# Terminal 1 · SigLIP 2 and the v16 knowledge bank
+# Terminal 1 · SigLIP 2 and the AgriKB knowledge bank
 .venv-agent/bin/python -m new_agent.serve_kb \
   --kb assets/wiki-v16 --siglip assets/siglip2 \
   --cache outputs/agriagent-quickstart/kb-cache
@@ -106,21 +127,21 @@ In a fourth terminal, generate a query manifest and classifier cards, then run A
 
 ### Score predictions
 
-For Test1019, use the original query images and a truth JSONL file with `image_sha256` and `true_code` on every row. The scorer pairs predictions and truth one-to-one by image SHA-256.
+To evaluate predictions on OpenAgri, provide a truth JSONL file with `image_sha256` and `true_code` on every row. The scorer pairs predictions and truth one-to-one by image SHA-256.
 
 ~~~bash
 .venv-agent/bin/python -m new_agent.score \
   --predictions outputs/agriagent-quickstart/prediction/predictions.jsonl \
-  --truth assets/test1019-truth.jsonl
+  --truth assets/openagri-test-truth.jsonl
 ~~~
 
 ### Replay the historical benchmark
 
-If you have the archived Test1019 run, replay its raw review answers on CPU and check both predictions for each image against `evaluation/paired.csv`. Pass `--image-root` to also verify reference selection, image hashes, and presentation order.
+Replay archived OpenAgri review answers on CPU to check both predictions for each image against `evaluation/paired.csv`. Pass `--image-root` to also verify reference selection, image hashes, and presentation order.
 
 ~~~bash
 .venv-agent/bin/python -m new_agent.replay \
-  --archive-run /path/to/run_20261118_174647_gNlZXt \
+  --archive-run /path/to/openagri-run \
   --image-root assets/wiki-v16/images
 ~~~
 
