@@ -20,32 +20,38 @@
   <img alt="Hugging Face: Coming Soon" src="https://img.shields.io/badge/Hugging%20Face-Coming%20Soon-F9CB43?style=flat-square&amp;logo=huggingface&amp;logoColor=231F20">
 </p>
 
-<p><a href="#method">🔬 Method</a> · <a href="#results">📊 Results</a> · <a href="#quick-start">🚀 Quick Start</a> · <a href="#evaluation">🎯 Evaluation</a></p>
+<p><a href="#highlights">✨ Highlights</a> · <a href="#method">🔬 Method</a> · <a href="#results">📊 Results</a> · <a href="#quick-start">🚀 Quick Start</a> · <a href="#evaluation">🎯 Evaluation</a></p>
 
 </div>
 
 <p align="center">
   <a href="figures/agriagent-overview.png"><img src="figures/agriagent-overview.png" alt="AgriAgent workflow with a specialist classifier, AgriKB retrieval, and two-order review" width="900"></a><br>
-  <em>AgriAgent compares classifier and retrieval evidence, then reviews disagreements in both candidate orders.</em>
+  <em>AgriAgent combines a specialist classifier with multimodal search over AgriKB and checks candidate diagnoses against visible traits.</em>
 </p>
 
-AgriAgent identifies crop diseases and pests from images, including classes outside its image classifier's label set. It combines classifier predictions with retrieved reference images and descriptions, then reviews disagreements between the two sources. On the **OpenAgri test set**, review improved accuracy from **67.62% to 69.77%** across 1,019 images.
+AgriAgent identifies crop diseases and pests from images, including classes absent from task training. It uses **evidence-grounded differential reasoning (EGDR)** to compare visually similar candidates using reference images, descriptions, and traits visible in the query image. On OpenAgri, AgriAgent achieved **69.77% overall accuracy** across 211 classes and **50.63% on classes absent from task training**.
+
+## Highlights
+
+- **Open-world recognition.** A specialist classifier proposes candidates from 107 known classes, while AgriKB offers reference images and descriptions for all 211 OpenAgri classes, including 104 absent from task training.
+- **Evidence-grounded comparisons.** The agent checks distinguishing traits such as lesion patterns and insect markings against the query image. When a distinction remains unresolved, it searches AgriKB by image, class name, or description to find evidence for that specific comparison.
+- **Extendable knowledge coverage.** In the paper's field evaluation, adding references for 27 classes to AgriKB with the agent model fixed yielded **75.00% accuracy on 100 images** from those classes.
 
 ## Method
 
-1. **Recognize from visual evidence.** AgriAgent uses a fine-tuned Qwen3-VL-4B model to describe visible traits and compare candidates. A ViT-L/16 classifier proposes three classes. AgriAgent then searches by image, name, or description. SigLIP 2 and a Qwen visual reranker bring the most relevant references into the comparison.
-2. **Review conflicting candidates.** When the classifier and the first reranked visual search favor different classes, AgriAgent compares one reference image per candidate in both presentation orders. It adopts the agreed class when both reviews select the same candidate and the initial prediction belongs to the pair.
+1. **Observe and retrieve candidates.** A fine-tuned Qwen3-VL-4B model describes visible traits. A ViT-L/16 classifier proposes three classes, and visual retrieval uses SigLIP 2 and a Qwen reranker to bring similar examples from AgriKB into the comparison.
+2. **Distinguish candidates.** The agent compares the query image with retrieved references and descriptions. Follow-up searches target traits that distinguish the closest candidates.
+3. **Review conflicting top candidates.** Counterbalanced differential adjudication (CDA) compares the classifier's top candidate and the first reranked visual search's top candidate in both presentation orders. It adopts the agreed class when both reviews select the same candidate and the initial prediction belongs to the pair.
 
 ## Results
 
 | OpenAgri test set | Correct / Images | Accuracy |
 | :--- | ---: | ---: |
-| Initial recognition | 689 / 1,019 | 67.62% |
-| **After two-order review** | **711 / 1,019** | **69.77%** |
-| Classes covered by the classifier (107) | 471 / 545 | 86.42% |
-| Classes outside the classifier label set (104) | 240 / 474 | 50.63% |
+| **AgriAgent overall** | **711 / 1,019** | **69.77%** |
+| Known classes (107) | 471 / 545 | 86.42% |
+| Classes absent from task training (104) | 240 / 474 | 50.63% |
 
-Final macro accuracy across the 211 classes was **68.84%**.
+AgriAgent achieved **68.84% class-macro accuracy**. With the specialist classifier fixed, expanding AgriKB from zero to 211 classes raised overall accuracy from **47.60% to 69.77%**. The paper's separate CDA ablation measured a **2.15 percentage-point gain** over the initial prediction (67.62% to 69.77%).
 
 ## Quick Start
 
@@ -71,11 +77,7 @@ Place the original assets at the paths below, or adjust the command arguments. K
 | `assets/wiki-v16/` | AgriKB snapshot with `index.db`, `manifest.json`, `catalog.json`, `neighbors.jsonl`, `canonical_label_registry.jsonl`, and the `images/` directory |
 | `assets/queries/` | An image directory. A single image path also works. |
 
-The knowledge bank used for inference covers 211 classes, with 244 source entries and 525 reference images. Verify the model weights and index with the release checksums.
-
-~~~bash
-sha256sum -c config/external_assets.sha256
-~~~
+The AgriKB snapshot used by the inference commands covers 211 classes, with 244 source entries and 525 reference images.
 
 ### Start the services
 
@@ -140,7 +142,7 @@ In a fourth terminal, generate a query manifest and classifier cards, then run A
 
 ### Score predictions
 
-To evaluate predictions on OpenAgri, provide a truth JSONL file with `image_sha256` and `true_code` on every row. The scorer pairs predictions and truth one-to-one by image SHA-256.
+To evaluate predictions on OpenAgri, provide a truth JSONL file with `image_sha256` and `true_code` on every row.
 
 ~~~bash
 .venv-agent/bin/python -m agent.score \
@@ -150,7 +152,7 @@ To evaluate predictions on OpenAgri, provide a truth JSONL file with `image_sha2
 
 ### Replay the historical benchmark
 
-Replay archived OpenAgri review answers on CPU to check both predictions for each image against `evaluation/paired.csv`. Pass `--image-root` to also verify reference selection, image hashes, and presentation order.
+Replay archived OpenAgri review answers on CPU to check both predictions for each image against `evaluation/paired.csv`. Pass `--image-root` to include the reference images in the replay.
 
 ~~~bash
 .venv-agent/bin/python -m agent.replay \
